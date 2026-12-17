@@ -14,7 +14,7 @@ Rather than comparing tumors and models directly across thousands of raw gene ex
 
 ## Quick Start
 
-Requires **Python 3.12**.
+Requires **Python 3.12+** (compatible with Python 3.12–3.14 prebuilt wheels; tested on Python 3.12).
 
 ```bash
 git clone https://github.com/wajdidhifli/RegMatch.git
@@ -34,7 +34,7 @@ python3 -m pytest -q
 ### Deploying on Streamlit Community Cloud
 
 1. Set repository to **`wajdidhifli/RegMatch`**, branch **`main`**, and main file **`app.py`**.
-2. Choose **Python `3.12`** under Advanced settings (uses [`requirements.txt`](requirements.txt) and [`.streamlit/config.toml`](.streamlit/config.toml)).
+2. Deploy using the default Python runtime (3.12–3.14 supported; installs from [`requirements.txt`](requirements.txt) with [`.streamlit/config.toml`](.streamlit/config.toml)).
 
 ## Repository Overview
 
