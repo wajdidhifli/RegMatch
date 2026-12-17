@@ -1,0 +1,121 @@
+{
+  "repository": "msquatrito/shiny_GlioVis",
+  "commit": "eae2ce7852baf0536460fe1080b1ef395c853e59",
+  "retrieval_date": "2026-11-15",
+  "datasets": [
+    {
+      "study": "Bao",
+      "path": "data/datasets/Bao.Rds",
+      "bytes": 18143335,
+      "git_blob_sha1": "63e170631bdbdc9155653e13fecf1ef510c177d1",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Bao.Rds"
+    },
+    {
+      "study": "Donson",
+      "path": "data/datasets/Donson.Rds",
+      "bytes": 1824316,
+      "git_blob_sha1": "8c886c12619e3c754c1ca0f587a26d5ec746392a",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Donson.Rds"
+    },
+    {
+      "study": "Ducray",
+      "path": "data/datasets/Ducray.Rds",
+      "bytes": 3370781,
+      "git_blob_sha1": "730814716b577cf200f23410f9cf4d4848f7470a",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Ducray.Rds"
+    },
+    {
+      "study": "Gill",
+      "path": "data/datasets/Gill.Rds",
+      "bytes": 6255681,
+      "git_blob_sha1": "556c7c2d437947135fe6eb6ebc9c9d835e704803",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Gill.Rds"
+    },
+    {
+      "study": "Gravendeel",
+      "path": "data/datasets/Gravendeel.Rds",
+      "bytes": 18023104,
+      "git_blob_sha1": "cb411ca6343ead6538cb7921d1e7bf206d9e920b",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Gravendeel.Rds"
+    },
+    {
+      "study": "Grzmil",
+      "path": "data/datasets/Grzmil.Rds",
+      "bytes": 2166624,
+      "git_blob_sha1": "c54c3f0d4f4f51ec456116b73efbb83fa9670e16",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Grzmil.Rds"
+    },
+    {
+      "study": "Ivy_GAP",
+      "path": "data/datasets/Ivy_GAP.Rds",
+      "bytes": 36833764,
+      "git_blob_sha1": "8bc2bb6aa0450a7f7f3ea1e34df9741c6b2a29ee",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Ivy_GAP.Rds"
+    },
+    {
+      "study": "Kwom",
+      "path": "data/datasets/Kwom.Rds",
+      "bytes": 3860473,
+      "git_blob_sha1": "310f3d3049f0a05a66ef8c93d1da15fbc0c2149b",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Kwom.Rds"
+    },
+    {
+      "study": "Li",
+      "path": "data/datasets/Li.Rds",
+      "bytes": 1623428,
+      "git_blob_sha1": "369eb6e99c60db6173faae526623ad57f9c315a1",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Li.Rds"
+    },
+    {
+      "study": "Murat",
+      "path": "data/datasets/Murat.Rds",
+      "bytes": 5377022,
+      "git_blob_sha1": "93333381bd84938fa5a2d884eb8664257be6d15d",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Murat.Rds"
+    },
+    {
+      "study": "Oh",
+      "path": "data/datasets/Oh.Rds",
+      "bytes": 6271318,
+      "git_blob_sha1": "a716d11eeb1fd8abf3938fa0d31e5a81226415bb",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Oh.Rds"
+    },
+    {
+      "study": "Reifenberger",
+      "path": "data/datasets/Reifenberger.Rds",
+      "bytes": 4610128,
+      "git_blob_sha1": "ef7aa05daa8dbad6e86bba5dbf7d58b1eb04e9e3",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Reifenberger.Rds"
+    },
+    {
+      "study": "Rembrandt",
+      "path": "data/datasets/Rembrandt.Rds",
+      "bytes": 35939290,
+      "git_blob_sha1": "6a1aa4781d925dac0163b93259451dabf86a50e8",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Rembrandt.Rds"
+    },
+    {
+      "study": "TCGA_GBM",
+      "path": "data/datasets/TCGA_GBM.Rds",
+      "bytes": 86011476,
+      "git_blob_sha1": "e16f7986a2cfe8c04dd4dd1d82354b7b10e1735d",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/TCGA_GBM.Rds"
+    },
+    {
+      "study": "Vital",
+      "path": "data/datasets/Vital.Rds",
+      "bytes": 2683832,
+      "git_blob_sha1": "f0a11e259e10112751e0662f1b481fa1b23e4c8e",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Vital.Rds"
+    },
+    {
+      "study": "Walsh",
+      "path": "data/datasets/Walsh.Rds",
+      "bytes": 3504018,
+      "git_blob_sha1": "59c4068bc1eda4b5c4acc07a728c1ba8db1a1941",
+      "url": "https://raw.githubusercontent.com/msquatrito/shiny_GlioVis/eae2ce7852baf0536460fe1080b1ef395c853e59/data/datasets/Walsh.Rds"
+    }
+  ],
+  "historical_GBM_cRegMap_source_version_match": "not established",
+  "external_paired_cohorts_requested": false
+}

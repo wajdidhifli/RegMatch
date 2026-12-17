@@ -1,0 +1,70 @@
+{
+  "target": "Y",
+  "activators": [
+    "A",
+    "B"
+  ],
+  "repressors": [
+    "R"
+  ],
+  "coefficients": [
+    0.007964113785538593,
+    1.9944429573116975,
+    -0.7010678877372086,
+    -1.2081876835913572,
+    0.3861054353071151
+  ],
+  "features": [
+    "intercept",
+    "A",
+    "B",
+    "R",
+    "coact_product"
+  ],
+  "fit_donors": [
+    "reference_1",
+    "reference_10",
+    "reference_11",
+    "reference_12",
+    "reference_13",
+    "reference_14",
+    "reference_15",
+    "reference_16",
+    "reference_17",
+    "reference_18",
+    "reference_19",
+    "reference_2",
+    "reference_20",
+    "reference_21",
+    "reference_22",
+    "reference_23",
+    "reference_24",
+    "reference_25",
+    "reference_26",
+    "reference_27",
+    "reference_28",
+    "reference_29",
+    "reference_3",
+    "reference_30",
+    "reference_31",
+    "reference_32",
+    "reference_33",
+    "reference_34",
+    "reference_35",
+    "reference_36",
+    "reference_37",
+    "reference_38",
+    "reference_39",
+    "reference_4",
+    "reference_40",
+    "reference_5",
+    "reference_6",
+    "reference_7",
+    "reference_8",
+    "reference_9"
+  ],
+  "domain": "synthetic_verification",
+  "reference_sha256": "8a63e83b88f3211d60b9886f35de3f5ac49676c946121094c7191b25aeed4c65",
+  "query_fitting": false,
+  "sha256": "c1d9e23b19895aacff61a0a48de43c8423768d67180e536312721523d12460b9"
+}

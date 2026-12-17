@@ -1,0 +1,39 @@
+{
+  "version": "published-reconstruction-audit-v1",
+  "status": "partial_components_verified_not_end_to_end_compatible",
+  "network": "../GBMcRegMap/data/refinedGRN.rda",
+  "features": "scientific/manifests/features_539.csv",
+  "requested_features": 539,
+  "minimum_targets_per_sign_after_completion": 5,
+  "target_supplementation": {
+    "status": "required_not_reconstructed",
+    "ranking_basis": "published R2 ranking; original alternative candidates not recovered",
+    "TFs_requiring_supplementation": 151,
+    "additional_signed_target_memberships_required": 344,
+    "invented_target_edges_allowed": false
+  },
+  "expression_estimation": {
+    "implementation": "LatNet expected-expression adapter for fixed selected programs",
+    "fit_population": "reference samples only",
+    "query_refitting": false,
+    "recursive_imputed_predictors": false,
+    "single_query_supported_in_verification": true,
+    "cross_platform_transfer_validated": false,
+    "missing_reference_response_or_predictors": "not estimable; never return fake zero predictions"
+  },
+  "influence_fallback": {
+    "statistic": "per-regulator training-reference median in raw influence units",
+    "prospective_adaptation": "freeze training medians for new queries",
+    "missing_training_median": "error",
+    "evaluation_cohort_median_fitting": false,
+    "mean_or_standardized_zero_equivalence_claim": false
+  },
+  "gliovis_source_commit": "eae2ce7852baf0536460fe1080b1ef395c853e59",
+  "original_patient_profiles": 1612,
+  "source_profiles_linked": 1608,
+  "historical_source_release_equivalence_verified": false,
+  "final_preprocessing_and_centering": null,
+  "external_evaluation_allowed": false,
+  "production_adoption_allowed": false,
+  "seed": 20261115
+}

@@ -1,0 +1,92 @@
+# Python / test / OS caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Local manuscript directories, build helpers, and root working notes
+paper/
+*communications*/
+/*.md
+!/README.md
+/*.png
+scripts/build_paper_results.py
+scripts/verify_release.py
+run_revised_study.sh
+data/quality/*.md
+data/quality/*.json
+
+# Legacy local-path R helpers and pre-audit prototype scripts/exports
+check_clinical.R
+check_metadata.R
+check_names.R
+check_seurat.R
+check_values.R
+export_baselines.R
+export_full_data.R
+export_metadata.R
+export_patients.R
+export_validation_data.R
+find_iavarone.R
+list_slots.R
+consolidate_combat.R
+fetch_geo_data.R
+infer_influence_robust.R
+benchmark_experiments.py
+case_study_analysis.py
+compare_metrics.py
+consolidate_models.py
+get_top_drivers.py
+top_biological_drivers.txt
+organoid_influence.csv
+pdx_influence.csv
+ccle_subtypes_pam.csv
+patient_subtypes.csv
+patient_subtypes_pam.csv
+
+# Internal working logs, R dumps, and local-path manifests under scientific/
+scientific/*.rtf
+scientific/**/*.md
+scientific/**/*.txt
+scientific/manifests/asset_hashes.csv
+scientific/reports/g1/history_search.json
+scientific/reports/g1/prior_external_exposure.json
+scientific/reports/g1/reproducibility.json
+scientific/reports/grn_rebuild/
+scientific/sources/published_methods/*.xml
+
+# Raw downloaded GEO / TCGA / external source data (re-fetchable via scripts)
+*.soft
+*.soft.gz
+*series_matrix.txt.gz
+*_FPKM.txt.gz
+GSE151357/
+data/external/
+scientific/sources/gliovis/*.Rds
+scientific/sources/clinical/*.xlsx
+
+# Large re-generable intermediate caches & legacy exports
+scientific/reports/published_pipeline/gliovis/
+scientific/reports/g1/r_assets/
+mapped_*.csv
+patient_influence_full_zscored.csv
+patient_influence_subset.csv
+pdx_influence_subset.csv
+temp_*.csv
+results/
+benchmark_results/
+case_study_results/
+legacy_archive/
+
+# Internal recovery archives (retain only core regression contract files)
+recovery/*
+!recovery/original_baseline/
+recovery/original_baseline/*
+!recovery/original_baseline/core.py
+!recovery/original_baseline/infer_influence.R
+!recovery/original_baseline/validation.py
+
+# Local debug / scratch scripts
+debug_*
+test_*.R
+test_pipeline.py

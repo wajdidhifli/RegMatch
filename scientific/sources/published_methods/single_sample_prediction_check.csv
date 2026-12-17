@@ -1,0 +1,2 @@
+"check","single_sample_prediction","batch_first_prediction","same_prediction","scope"
+"LatNet low-level expected-expression prediction",0.119250410612383,0.119250410612383,TRUE,"Synthetic regression feasibility only; not reconstructed GBM preprocessing"

@@ -1,0 +1,12 @@
+numpy>=1.26,<2.1
+pandas>=2.2,<3
+scipy>=1.13,<2
+scikit-learn>=1.4,<1.7
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+streamlit>=1.35,<2
+openpyxl>=3.1,<4
+requests>=2.31,<3
+numba>=0.60,<0.62
+umap-learn>=0.5.6,<0.6
+pytest>=8,<10

@@ -1,0 +1,35 @@
+{
+  "stage": "reconstruction_feasibility",
+  "date": "2026-11-15",
+  "seed": 20261115,
+  "final_reference_fitted": false,
+  "external_benchmark_locked": false,
+  "packages": {
+    "numpy": "2.0.2",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2"
+  },
+  "sha256": {
+    "scientific/config/reconstruction_v1.json": "3aba73da69732ab97ad2113d4e7e13f8f5ea4674182fe201b9894dc1e64b795d",
+    "scientific/reconstruction/frozen.py": "17378f35de2131aa6bc3d229addacb5f3558479b0f76909a9154e6e13410008c",
+    "scientific/reconstruction/PROTOCOL_v1.md": "b35f1757c4d83d0793a3123b8ecc150918e5c9e7b5330c7d42d0b8f61f69b3b5",
+    "scientific/manifests/features_539.csv": "e22a490754e4500a184679eeec8d3e9b19c1bd3d45378da7a7235daee0bd76bc",
+    "patient_influence_full.csv": "9ec4e38bab218991d75fafeeb914f63de0c575d4048542a7b1d1833a0c6de3cb",
+    "scientific/reports/g1/r_assets/network_edges.csv": "5b05a106f7fbbde0ae4e008293e937776feacfdb32229a429bff953359d67fa1",
+    "scientific/scripts/inventory_reconstruction.py": "cec1b45874bc104dfa7e063a528d414adc7e3eb528ab61686a583a7fce18d282",
+    "GSE59612_contrast-enhancing_glioma_FPKM.txt.gz": "31c133e6001a7f1a5516997bfd301a3798c0c789163e0d94aa7b91df0e4e0adc",
+    "GSE59612_non-enhancing_glioma_FPKM.txt.gz": "60decb5c0eda7b6e8bb1f49dd0130d9f0b9a923104843fc1198794f9871b361a",
+    "scientific/manifests/reconstruction/local_series_assets.csv": "904249a7be57b25876046b5ef42e9f783a62d9d136ec78cdbaf1c27147b0748b",
+    "scientific/manifests/reconstruction/gill_expression_sample_links.csv": "575ea8a3f8ef2ade23c3dc7cd5fdefeaa0a2da041aeaea997ef8c0b40cc10c8f",
+    "scientific/manifests/reconstruction/atlas_study_recovery.csv": "cdf8a722288bf016c755c416ab3a08413b10122cdb7efef96b9641d42b60ed17",
+    "scientific/manifests/reconstruction/local_atlas_sample_links.csv": "3fd556f4c434bda58191ca81aae0ba90e4a779b227d336b2f553185c8e42f72c",
+    "scientific/manifests/reconstruction/gill_candidate_identifier_links.csv": "19093a0cecf0d501db3ff47aa261604940c1fa062ae87e4b8ddd2988cc1f2c31",
+    "scientific/manifests/reconstruction/gill_unambiguous_target_support.csv": "86fe82298ad0b56123fb936affa137c9f3aa0f7ad596fe4261eef9af33a88ddc"
+  },
+  "production_files_sha256": {
+    "app.py": "e8145384d0b241a0f60eb18f9ccd668a19426050920fcc161ed624d3a8f95588",
+    "core.py": "147c0ac4cf0ecba76559ff7772dbeeedff5b7b8048ba6bc240db85b690948f2f",
+    "infer_influence.R": "3e042d62162cdda4519426097f3514e01c9908d31628dcf50ad0e4504da9d556",
+    "visualization.py": "80f3e3be62a5a63b177840c6de1c6cd12e9797395c13871e70cc4320c127ddab"
+  }
+}

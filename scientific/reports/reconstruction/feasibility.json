@@ -1,0 +1,16 @@
+{
+  "status": "reconstruction feasibility; no final reference fitted or adopted",
+  "exactly_linked_local_atlas_profiles": 394,
+  "local_series_value_linked_profiles": 219,
+  "gill_available_tumor_expression_profiles": 75,
+  "gill_exact_atlas_links": 59,
+  "gill_proposed_Human_suffix_links": 16,
+  "gill_unambiguous_finite_gene_intersection": 49566,
+  "gill_supported_requested_TFs_after_diagnostic_filter": 509,
+  "gill_requested_TFs": 539,
+  "gill_full_539_coverage": false,
+  "important": "Input availability is not numerical compatibility, donor independence or accepted preprocessing",
+  "external_test_expression_read": false,
+  "external_retrieval_run": false,
+  "production_changed": false
+}

@@ -1,0 +1,19 @@
+{
+  "representation": "Exact stored 539-feature published joint-atlas profiles; no new normalization/imputation",
+  "classes": "Stored classificationInfluence1",
+  "coordinate_source": "mchRMO Seurat joint UMAP",
+  "raw_model_warning": "Raw CCLE influence object has a different feature set and values; it is not the joint-map model representation",
+  "external_display": "Approximate neighbor barycenter, not published out-of-sample transform",
+  "sha256": {
+    "data/published/model_metadata.csv": "7f87d5f15140164c6010c4d86e7e1b95081567cb0f3e374006e84115228328f8",
+    "data/published/joint_coordinates.csv": "b992d331d7783188f3bd6e5a136aeac3dc6233abbfa26e399211f5e9d61484d5",
+    "data/published/patient_metadata.csv": "78decc3ad55e3030b7667208a8796c9ca2c4e271633d4652805fd31d4586e83d",
+    "data/published/model_influence.csv": "fd5731289225bc9e688e3898555d4c7fa9693e14cbb8a381e54e00d38f21e1d0",
+    "data/published/patient_influence.csv": "9ec4e38bab218991d75fafeeb914f63de0c575d4048542a7b1d1833a0c6de3cb",
+    "data/published/feature_coverage.csv": "22e86f1b78d104580c65c8f1115e1672fb0ef9fded93a92e66b79dceae75e0f1",
+    "scripts/export_published_atlas.R": "f9d52ceaf6101e3208995a08dd663682fd3cd95f345ef7005af3d5adaa49661f",
+    "recommendation.py": "b8f9ca7c3924ed5746a0db15325357fa81b3aa4632ca20fae3d7db2dc96c7aa6",
+    "app.py": "f7ebf81d5895f28218dad73acb0b5937cd8790657d68246df5d38e18eb4fd62a",
+    "atlas_io.py": "5ea7715aa43d67db1bf66b75eff397d16a1ea919b647785dfa240f54efc78dea"
+  }
+}

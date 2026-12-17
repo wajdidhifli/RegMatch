@@ -1,0 +1,8 @@
+donor,study,deposited_profiles,available_profiles,regions,query_candidate,organoid_candidate,representative_rule,idh_status,primary_eligibility,exact_atlas_id_overlap,region_key,2wk,4wk,12wk
+GSE141945:7788,GSE141945,25,25,ANT;LAT;MED;PMS;POS,7788ANT_Tumor,7788ANT_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False,7788ANT,7788ANT_2wk,7788ANT_4wk,7788ANT_12wk
+GSE141945:7790,GSE141945,5,5,,7790_Tumor,7790_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False,7790,7790_2wk,7790_4wk,7790_12wk
+GSE141945:7803,GSE141945,5,5,,7803_Tumor,7803_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False,7803,7803_2wk,7803_4wk,7803_12wk
+GSE141945:7867,GSE141945,5,5,,7867_Tumor,7867_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False,7867,7867_2wk,7867_4wk,7867_12wk
+GSE141945:7930,GSE141945,5,5,,7930_Tumor,7930_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False,7930,7930_2wk,7930_4wk,7930_12wk
+GSE141945:7955,GSE141945,5,5,,7955_Tumor,7955_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False,7955,7955_2wk,7955_4wk,7955_12wk
+GSE141945:7966,GSE141945,5,5,,7966_Tumor,7966_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False,7966,7966_2wk,7966_4wk,7966_12wk

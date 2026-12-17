@@ -1,0 +1,26 @@
+study,donor,deposited_profiles,available_profiles,regions,query_candidate,organoid_candidate,representative_rule,idh_status,primary_eligibility,exact_atlas_id_overlap
+GSE141945,GSE141945:7788,25,25,ANT;LAT;MED;PMS;POS,7788ANT_Tumor,7788ANT_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:7790,5,5,,7790_Tumor,7790_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:7803,5,5,,7803_Tumor,7803_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:7867,5,5,,7867_Tumor,7867_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:7884,10,10,F;T,7884F_Tumor,7884F_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:7930,5,5,,7930_Tumor,7930_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:7955,5,5,,7955_Tumor,7955_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:7966,5,5,,7966_Tumor,7966_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:8010,4,4,,,,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,excluded_missing_2wk_pair,False
+GSE141945,GSE141945:8017,4,4,,8017_Tumor,8017_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:8032,4,4,,8032_Tumor,8032_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:8036,4,4,,8036_Tumor,8036_2wk,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,pending_IDH_and_compatibility,False
+GSE141945,GSE141945:8080,2,0,,,,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,excluded_missing_processed_expression,False
+GSE141945,GSE141945:8095,2,0,AS,,,2wk; lexicographically first region with both tumor and 2wk organoid,unknown,excluded_missing_processed_expression,False
+GSE303683,GSE303683:17,2,2,,Tumor17,GO17,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:36,2,2,,Tumor36,GO36,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:37,2,2,,Tumor37,GO37,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:38,2,2,,Tumor38,GO38,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:39,2,2,,Tumor39,GO39,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:41,2,2,,Tumor41,GO41,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:42,2,2,,Tumor42,GO42,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:43,2,2,,Tumor43,GO43,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:54,2,2,,Tumor54,GO54,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:57,2,2,,Tumor57,GO57,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False
+GSE303683,GSE303683:58,2,2,,Tumor58,GO58,2wk; lexicographically first region with both tumor and 2wk organoid,IDH-wildtype_study_reported,pending_IDH_and_compatibility,False

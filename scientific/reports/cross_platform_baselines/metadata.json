@@ -1,0 +1,10 @@
+{
+  "n_studies": 16,
+  "n_tumors": 1608,
+  "n_models_named": 41,
+  "shared_genes": 10178,
+  "shared_tf_mrna_genes": 363,
+  "hvg_count": 2000,
+  "cpca_n_pcs": 4,
+  "cpca_alpha": 1.0
+}

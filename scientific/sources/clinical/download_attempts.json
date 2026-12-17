@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7556703/bin/NIHMS1545303-supplement-9.xlsx",
+    "status": "failed",
+    "reason": "Response is not an XLSX archive"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7556703/bin/NIHMS1545303-supplement-9.xlsx",
+    "status": "failed",
+    "reason": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://europepmc.org/articles/PMC7556703/bin/NIHMS1545303-supplement-9.xlsx",
+    "status": "failed",
+    "reason": "HTTP Error 403: Forbidden"
+  }
+]

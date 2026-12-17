@@ -1,0 +1,17 @@
+[
+  {
+    "file": "GBM_cRegMap_PMC12000621.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12000621/fullTextXML",
+    "sha256": "a5786f5b8208051de84693b6fb3b3cfaf53f7d0577d572a9b59eb42140a48188"
+  },
+  {
+    "file": "LatNet_PMC7394327.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7394327/fullTextXML",
+    "sha256": "7bd474343f9dfb558a93b51d04c4190a547fa2affe54cfcf81613031c9b2c6f9"
+  },
+  {
+    "file": "LatNet.R",
+    "url": "https://raw.githubusercontent.com/i3bionet/LatNet/master/LatNet.R",
+    "sha256": "8907456f8e481af1d2abf968371c99ce35486f0c662c6ecc343665db2d1add21"
+  }
+]

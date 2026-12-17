@@ -1,0 +1,34 @@
+{
+  "source_repository_commit": "eae2ce7852baf0536460fe1080b1ef395c853e59",
+  "cohorts_recovered": 16,
+  "atlas_profiles_linked": 1608,
+  "original_atlas_profiles": 1612,
+  "exact_links": 1090,
+  "punctuation_normalized_links": 518,
+  "missing_atlas_profiles": [
+    "TCGA-02-0006",
+    "TCGA-02-0037",
+    "TCGA-02-0055",
+    "TCGA-12-0615"
+  ],
+  "independent_donors_verified": false,
+  "historical_release_equivalence_verified": false,
+  "published_space_compatibility": "Unresolved",
+  "mean_absolute_legacy_median_z": 0.02670566308047001,
+  "max_absolute_legacy_median_z": 0.29398635677710094,
+  "median_diagnostic_scope": "Stored reference influences only; not calibration of new expression projections",
+  "remaining_work": [
+    "Restore R-syntactic gene names unambiguously and verify annotation",
+    "Reconcile source processing/centering and source release differences",
+    "Resolve R2 target supplementation before claiming the published full method",
+    "Validate reference prediction transfer and donor-level independence"
+  ],
+  "production_changed": false,
+  "external_retrieval_run": false,
+  "source_sha256": {
+    "scientific/scripts/summarize_gliovis_recovery.py": "1b3013f76a09cb6376c55daf3bed45763d77f88f6d9731969f31f0d413dacd11",
+    "scientific/reports/published_pipeline/gliovis/source_inventory.csv": "8a02654d8a7dce078136c1bcecee9726a5c08e61c443f0def0a67fa30978357e",
+    "scientific/reports/published_pipeline/gliovis/atlas_sample_links.csv": "03594574209bf609fc0c61c9c7d523afbac770322bf3e73ac7e3396a24a28847",
+    "scientific/sources/gliovis/download_receipt.json": "afb615f63349fc7b3a31dad4971af89b66afd44c5d25d5ebb9bf7c24c3deba20"
+  }
+}

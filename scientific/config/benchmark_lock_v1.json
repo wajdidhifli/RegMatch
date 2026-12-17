@@ -1,0 +1,117 @@
+{
+  "version": "G1-v1-locked",
+  "locked_utc": "2026-12-14T10:37:37.071781+00:00",
+  "development_cohort": "GSE141945 (11 pairs; 7 WES-verified IDH-wt in GSE141944)",
+  "external_cohort": "GSE303683 (11 IDH-wildtype pairs; prior 203-feature exploration explicitly disclosed)",
+  "preprocessing": "Sample-local log2(CPM+1) for counts / log2(TPM+1) for TPM; leave-one-donor-out training tumor gene means; stored signed targets (min 2 per sign); Welch t-statistic; training influence medians",
+  "selected_metric_influence": "ccc",
+  "selected_metric_expression": "ccc",
+  "selected_metric_tf_mrna": "ccc",
+  "development_metric_deltas_vs_ccc": {
+    "influence": {
+      "pearson": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "cosine": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "euclidean": {
+        "delta_mrr": -0.07121212121212121,
+        "ci_low": -0.21060606060606057,
+        "ci_high": 0.0
+      },
+      "salience_weighted": {
+        "delta_mrr": -0.03333333333333333,
+        "ci_low": -0.13636363636363635,
+        "ci_high": 0.036363636363636355
+      },
+      "spearman": {
+        "delta_mrr": -0.003030303030303032,
+        "ci_low": -0.009090909090909096,
+        "ci_high": 0.0
+      },
+      "culture_debiased": {
+        "delta_mrr": 0.045454545454545456,
+        "ci_low": 0.0,
+        "ci_high": 0.13636363636363635
+      }
+    },
+    "expression": {
+      "pearson": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "cosine": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "euclidean": {
+        "delta_mrr": -0.07575757575757577,
+        "ci_low": -0.2121212121212121,
+        "ci_high": 0.0
+      },
+      "salience_weighted": {
+        "delta_mrr": 0.045454545454545456,
+        "ci_low": 0.0,
+        "ci_high": 0.13636363636363635
+      },
+      "spearman": {
+        "delta_mrr": -0.022727272727272728,
+        "ci_low": -0.06818181818181818,
+        "ci_high": 0.0
+      },
+      "culture_debiased": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    "tf_mrna": {
+      "pearson": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "cosine": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "euclidean": {
+        "delta_mrr": -0.10606060606060606,
+        "ci_low": -0.25757575757575757,
+        "ci_high": 0.0
+      },
+      "salience_weighted": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "spearman": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "culture_debiased": {
+        "delta_mrr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    }
+  },
+  "input_sha256": {
+    "code": "0bcaa86dcbd39e8ac42e2f7065e0eb5c1666c59298c0e39b64a78dc9083b3cf3",
+    "network_edges": "5b05a106f7fbbde0ae4e008293e937776feacfdb32229a429bff953359d67fa1",
+    "gse141945_counts": "50ed47d4a6d859f94dbe93e2bca16299d3f1d865c0bd5b4160ceb2c8f19b6f2b",
+    "gse303683_part1": "03e4256a6521da7b337f7751610bee6279e16a7ed65c516ab9f6801532bbfce1",
+    "gse303683_part2": "4130d06a8c3e4b9c5844392a596fee33b2362fde1d7241ac3892cdf7ed0422f1"
+  },
+  "external_evaluation_authorized_by_lock": true,
+  "lock_sha256": "8210d8a1774063f732ca4ef79c621791e5f1b45f4c34569862a0f7dd9ce91cf1"
+}

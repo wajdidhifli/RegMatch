@@ -1,0 +1,14 @@
+"file","object","class","dimensions","slots","expression_dimensions","expression_all_na"
+"ccleExpression.rda","ccleExpression","data.frame","19221x42","","",NA
+"ccleRMO.rda","ccleRMO","RegMapObject","","descriptiveData;influence;expression;UMAP2D;seuratObject;classificationSota;classificationInfluence1;classificationInfluence1_table;classificationInfluence2;markersSota;markersPam1;markersPam2;cnvData;somaticMutations;clinicalData;crisprCas9Data","",TRUE
+"expUMAP_batchEffect.rda","expUMAP_batchEffect","gg;ggplot","","","",NA
+"geneConversionDB.rda","geneConversionDB","list","","","",NA
+"gseaMSigDB.rda","gseaMSigDB","tbl_df;tbl;data.frame","1436877x2","","",NA
+"HumanTF.rda","HumanTF","character","","","",NA
+"infUMAP_batchEffect.rda","infUMAP_batchEffect","gg;ggplot","","","",NA
+"mchRMO.rda","mchRMO","RegMapObject","","descriptiveData;influence;expression;UMAP2D;seuratObject;classificationSota;classificationInfluence1;classificationInfluence1_table;classificationInfluence2;markersSota;markersPam1;markersPam2;cnvData;somaticMutations;clinicalData;crisprCas9Data","",TRUE
+"nodes_positions.rda","nodesPositions","data.frame","251x3","","",NA
+"refinedGRN.rda","refinedGRN","coregnet","716x8269x32360","GRN;adjacencyList;coRegulators;evidences;evidenceDescription;inferenceParameters","",NA
+"stemDiffRMO.rda","stemDiffRMO","RegMapObject","","descriptiveData;influence;expression;UMAP2D;seuratObject;classificationSota;classificationInfluence1;classificationInfluence1_table;classificationInfluence2;markersSota;markersPam1;markersPam2;cnvData;somaticMutations;clinicalData;crisprCas9Data","",TRUE
+"toysets.rda","toysets","list","","","",NA
+"u87RMO.rda","u87RMO","RegMapObject","","descriptiveData;influence;expression;UMAP2D;seuratObject;classificationSota;classificationInfluence1;classificationInfluence1_table;classificationInfluence2;markersSota;markersPam1;markersPam2;cnvData;somaticMutations;clinicalData;crisprCas9Data","",TRUE

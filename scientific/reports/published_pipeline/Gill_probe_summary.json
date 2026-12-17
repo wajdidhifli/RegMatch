@@ -1,0 +1,63 @@
+{
+  "restored_gene_names": 408,
+  "ambiguous_names_excluded": 20,
+  "diagnostics": [
+    {
+      "scope": "all_source_profiles",
+      "minimum_measured_targets_per_sign": 2,
+      "TFs_compared": 508,
+      "patients_compared": 75,
+      "TFs_excluded_for_nonfinite_statistics": [],
+      "median_pearson": 0.8707495291755102,
+      "median_CCC": 0.8686985235253157,
+      "max_absolute_error": 14.403780252497292,
+      "mean_absolute_error": 0.39961720664024175,
+      "status": "simplified diagnostic; published R2 supplementation/LatNet/median stages not applied"
+    },
+    {
+      "scope": "all_source_profiles",
+      "minimum_measured_targets_per_sign": 5,
+      "TFs_compared": 342,
+      "patients_compared": 75,
+      "TFs_excluded_for_nonfinite_statistics": [],
+      "median_pearson": 0.9633077139511222,
+      "median_CCC": 0.9631273425585163,
+      "max_absolute_error": 2.5693078273095047,
+      "mean_absolute_error": 0.25027204989311247,
+      "status": "simplified diagnostic; published R2 supplementation/LatNet/median stages not applied"
+    },
+    {
+      "scope": "atlas_profiles_only",
+      "minimum_measured_targets_per_sign": 2,
+      "TFs_compared": 508,
+      "patients_compared": 75,
+      "TFs_excluded_for_nonfinite_statistics": [],
+      "median_pearson": 0.8473539641312825,
+      "median_CCC": 0.8442748538495749,
+      "max_absolute_error": 21.98684165235284,
+      "mean_absolute_error": 0.44984670677879846,
+      "status": "simplified diagnostic; published R2 supplementation/LatNet/median stages not applied"
+    },
+    {
+      "scope": "atlas_profiles_only",
+      "minimum_measured_targets_per_sign": 5,
+      "TFs_compared": 342,
+      "patients_compared": 75,
+      "TFs_excluded_for_nonfinite_statistics": [],
+      "median_pearson": 0.9486934895105787,
+      "median_CCC": 0.9477850271643615,
+      "max_absolute_error": 2.6101833428094903,
+      "mean_absolute_error": 0.3081012838083555,
+      "status": "simplified diagnostic; published R2 supplementation/LatNet/median stages not applied"
+    }
+  ],
+  "final_centering_selected": false,
+  "published_space_compatibility": "Unresolved",
+  "production_changed": false,
+  "external_retrieval_run": false,
+  "source_sha256": {
+    "scientific/reports/published_pipeline/gliovis/Gill_expression.csv.gz": "9afd8efd6c28339d1e57274a1d9038a6733b75184354a5e79ee762c15e23d760",
+    "scientific/reports/published_pipeline/R_name_registry.csv": "1d5295f127fcc60c2d8a85f3943e778b97552a3e86fbbe4585a102d3f5224bb5",
+    "scientific/scripts/probe_gliovis_Gill.py": "a40d9d147b636dbd6078cd0cd46592d3c807585854c0d5a601ff3126c9781859"
+  }
+}

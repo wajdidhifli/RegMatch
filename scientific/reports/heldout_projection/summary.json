@@ -1,0 +1,37 @@
+{
+  "candidate": "Fixed Gill assay target availability; signed CCLE pairwise R2 supplementation; Gill training means and residual medians",
+  "status": "diagnostic candidate; published-space compatibility unresolved",
+  "fit_donors": 21,
+  "heldout_donors": 6,
+  "fit_profiles": 54,
+  "heldout_profiles": 21,
+  "TFs_compared": 538,
+  "TFs_requested": 539,
+  "missing_TFs": [
+    "HIST1H1C"
+  ],
+  "added_memberships": 544,
+  "median_filled_values": 0,
+  "median_pearson": 0.7981970671670533,
+  "median_ccc": 0.797357572560083,
+  "mean_mae": 0.536863849653054,
+  "maximum_abs_error": 4.88982853862566,
+  "top1_preservation": 0.5238095238095238,
+  "top5_overlap": 0.7142857142857144,
+  "median_rank_spearman": 0.9376232561723066,
+  "gallery_note": "Fixed legacy CCLE gallery; compares projected and stored queries on identical features; no rebuilt CCLE projection",
+  "source_sha256": {
+    "expression": "9afd8efd6c28339d1e57274a1d9038a6733b75184354a5e79ee762c15e23d760",
+    "phenotype": "741d4ce8274979f4e9cd8f95377bb0a6e3ddc7a46c7e91e96ece50d0554ada6a",
+    "links": "03594574209bf609fc0c61c9c7d523afbac770322bf3e73ac7e3396a24a28847",
+    "registry": "1d5295f127fcc60c2d8a85f3943e778b97552a3e86fbbe4585a102d3f5224bb5",
+    "ccle": "6438988304ba833dc9e6d4a8c43e57ce872f1a5ea6c949fc527877db3cd846e7",
+    "network": "5b05a106f7fbbde0ae4e008293e937776feacfdb32229a429bff953359d67fa1",
+    "atlas": "9ec4e38bab218991d75fafeeb914f63de0c575d4048542a7b1d1833a0c6de3cb",
+    "models": "61bdb7708dcb4d6d0fbb321ad870d16e0f085d12e161a650538b750073f39688",
+    "code": "8fdf101b29aca4e51e0f57b322eb0fe6254c9a2cdc489d614c9962f192cb1ec5"
+  },
+  "external_retrieval_run": false,
+  "synthetic_or_query_refitting": false,
+  "expression_imputation": "none; fixed observed-target candidate"
+}

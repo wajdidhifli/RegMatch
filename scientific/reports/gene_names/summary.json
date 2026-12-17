@@ -1,0 +1,102 @@
+{
+  "Gill": {
+    "supported_before": 509,
+    "supported_after_conservative_mapping": 518,
+    "recovered_TFs": [
+      "ZNF311",
+      "NR1H3",
+      "ZNF215",
+      "ZNF790",
+      "ZBTB47",
+      "NSD1",
+      "ZNF429",
+      "HOXA6",
+      "CRYM",
+      "ZNF140",
+      "ZNF829"
+    ],
+    "lost_TFs_due_to_mapping_ambiguity_or_collision": [
+      "HOXC11",
+      "HOXA11"
+    ],
+    "remaining_unsupported_TFs": [
+      "ZNF529",
+      "SMAD1",
+      "PLAG1",
+      "RFX8",
+      "ZNF580",
+      "NFIA",
+      "STK36",
+      "SHOX2",
+      "KLF7",
+      "HOXC11",
+      "HOXB13",
+      "ZBTB10",
+      "ZNF28",
+      "PPP3CA",
+      "ELF3",
+      "HOXA11",
+      "HOXA1",
+      "ATF7IP",
+      "FLNA",
+      "RNF14",
+      "ZFP30"
+    ]
+  },
+  "CCLE": {
+    "supported_before": 507,
+    "supported_after_conservative_mapping": 510,
+    "recovered_TFs": [
+      "PRDM16",
+      "YBX3",
+      "ZNF497",
+      "HIST1H1C"
+    ],
+    "lost_TFs_due_to_mapping_ambiguity_or_collision": [
+      "HOXC11"
+    ],
+    "remaining_unsupported_TFs": [
+      "ZNF311",
+      "ARNT2",
+      "ZNF529",
+      "SMAD1",
+      "PLAG1",
+      "RFX8",
+      "ZNF580",
+      "NFIA",
+      "CENPU",
+      "STK36",
+      "SHOX2",
+      "KLF7",
+      "FEZF1",
+      "HOXC11",
+      "HOXB13",
+      "ZNF28",
+      "SOX13",
+      "PHIP",
+      "PPP3CA",
+      "ELF3",
+      "HOXA11",
+      "HOXA1",
+      "ZNF181",
+      "ZNF331",
+      "ATF7IP",
+      "ZNF302",
+      "RNF14",
+      "ZNF829",
+      "ZFP30"
+    ]
+  },
+  "snapshot_status": "Repository geneConversionDB; release/date unknown; diagnostic only, not a current HGNC-certified mapping",
+  "conflicting_regulator_canonical_target_pairs": 6,
+  "imputation_performed": false,
+  "historical_imputation_established": false,
+  "production_changed": false,
+  "external_retrieval_run": false,
+  "source_sha256": {
+    "../GBMcRegMap/data/geneConversionDB.rda": "1580e7fd6a49972c39a2fb5fbe369e8483c061f7169abcbd0686d75406e6730f",
+    "scientific/reports/gene_names/hgnc_symbol.1.csv": "cb5639307aecc8730e00b201ffe32fdccc1e45f4b8cba6f901c7a6e18eb53eb9",
+    "scientific/reports/gene_names/external_synonym.csv": "8b0110c838f53efa2e33bbad114f744cde13d09af2308e54575d61a00490d21d",
+    "scientific/scripts/audit_gene_names.py": "261ef5d0edf6bc10fd54c6d67ca74f526364e182ab1ca1fe30007537dcf24970"
+  }
+}

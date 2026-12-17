@@ -1,0 +1,17 @@
+"Dataset","Publication ref.","Accession number","Platform","Samples","Mean age"
+"Bao","Genome Res. 2014","GSE48865","Illumina HiSeq 2000",100,NA
+"Donson","J Immunol. 2012","GSE33331","Affymetrix HG-U133 Plus 2.0",21,NA
+"Ducray","Mol Cancer. 2010","E-TABM-898","Affymetrix HG-U133 Plus 2.0",48,55.7
+"Gill","Proc Natl Acad Sci U S A. 2014","GSE59612","Illumina HiSeq 2000",75,59.9
+"Gravendeel","Cancer Res. 2009","GSE16011","Affymetrix HG-U133 Plus 2.0",159,54.1
+"Grzmil","Cancer Res. 2011","GSE15824","Affymetrix HG-U133 Plus 2.0",15,50
+"Ivy_GAP","Science. 2018","GSE107560","Affymetrix Genome-Wide Human SNP 6.0",54,52.7
+"Kwom","PLoS One. 2015","GSE62153","Illumina HumanHT-12 V4.0",43,NA
+"Li","Oncotarget. 2014","GSE60184","Affymetrix HG-U133 Plus 2.0",23,NA
+"Murat","J Clin Oncol. 2008","GSE7696","Affymetrix HG-U133 Plus 2.0",80,51
+"Oh","PLoS One. 2014","GSE58399","Affymetrix Human Gene 1.0 ST",105,NA
+"Reifenberger","Int J Cancer. 2014","GSE53733","Affymetrix HG-U133 Plus 2.0",70,NA
+"Rembrandt","Mol Cancer Res. 2009","GSE108476","Affymetrix HG-U133 Plus 2.0",219,NA
+"TCGA_GBM","Nature. 2008","Firehose 2016_01_28","HG-UG133A / Agilent-4502A",522,NA
+"Vital","Neuro Oncol. 2010","GSE43289","Affymetrix HG-U133 Plus 2.0",26,62.3
+"Walsh","Mol Cancer Res. 2015","GSE51062","Affymetrix HG-U133 Plus 2.0",52,NA

@@ -1,0 +1,17 @@
+expression_column,proposed_geo_title,proposed_atlas_id,linkage_rule,status
+PC47Human,PC47,GSM1440449,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC52Human,PC52,GSM1440467,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC53Human,PC53,GSM1440440,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC55Human,PC55,GSM1440439,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC56Human,PC56,GSM1440468,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC57Human,PC57,GSM1440442,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC60Human,PC60,GSM1440433,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC61Human,PC61,GSM1440443,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC63Human,PC63,GSM1440453,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC64Human,PC64,GSM1440456,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC65Human,PC65,GSM1440426,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC66Human,PC66,GSM1440429,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC67Human,PC67,GSM1440458,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC68Human,PC68,GSM1440431,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC71Human,PC71,GSM1440460,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed
+PC72Human,PC72,GSM1440434,remove literal trailing Human; unique deposited title,candidate identifier reconciliation; not independently confirmed

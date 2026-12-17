@@ -1,0 +1,37 @@
+{
+  "retrieved_date": "2026-11-14",
+  "GSE141945": {
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141945",
+    "publication_doi": "10.1016/j.cell.2019.11.036",
+    "files": ["GSE141945_RNAseq.counts.csv.gz", "GSE141945_RNAseq.metadata.csv.gz"],
+    "specimens": "Glioblastoma tumors and paired organoids",
+    "grouping": "Numeric donor prefix; regions 7788ANT/MED/LAT/POS/PMS and 7884F/T grouped within donor",
+    "profiles": 81,
+    "independent_donors": 12
+  },
+  "GSE303683": {
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303683",
+    "publication_doi": "10.1186/s40364-026-00894-3",
+    "specimens": "11 paired IDH-wild-type GBM tumors and 2-week organoids (publication RNA-seq subset)",
+    "profiles": 22,
+    "independent_donors": 11
+  },
+  "network": {
+    "publication_doi": "10.1038/s41698-025-00890-0",
+    "source_object": "../GBMcRegMap/data/refinedGRN.rda",
+    "export": "scripts/export_network.R",
+    "published_atlas_feature_identities": 539,
+    "eligible_paired_study_features": 203
+  },
+  "legacy_dependency": {
+    "source_object": "../GBMcRegMap/data/ccleRMO.rda",
+    "source_export": "ccle_crispr.csv",
+    "release_note": "GBM-cRegMap publication describes AVANA DepMap 2019Q4; local CSV does not independently encode release/score-estimator metadata",
+    "score_label": "gene-effect score; not asserted to be Chronos"
+  },
+  "excluded_legacy_panels": {
+    "purported_organoids": "64 blood/gastrointestinal specimens; exclude",
+    "purported_pdx": "550 mixed human glioma/normal-brain specimens without established xenograft origin; exclude",
+    "disposition": "Historical inputs retained; never concatenate with verified model libraries"
+  }
+}

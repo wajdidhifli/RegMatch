@@ -1,0 +1,198 @@
+{
+  "status": "exploratory development with unresolved donor IDH; not the primary benchmark",
+  "representation": "within-study log2(CPM+1), training tumor means, stored signed targets (minimum 2 per sign), Welch statistics, training influence medians",
+  "rejected_ambiguous_gene_rows": [
+    "1-Dec",
+    "1-Mar",
+    "2-Mar",
+    "1-Mar",
+    "10-Mar",
+    "11-Mar",
+    "2-Mar",
+    "3-Mar",
+    "4-Mar",
+    "5-Mar",
+    "6-Mar",
+    "7-Mar",
+    "8-Mar",
+    "9-Mar",
+    "15-Sep",
+    "1-Sep",
+    "10-Sep",
+    "11-Sep",
+    "12-Sep",
+    "13-Sep",
+    "14-Sep",
+    "2-Sep",
+    "3-Sep",
+    "4-Sep",
+    "5-Sep",
+    "6-Sep",
+    "7-Sep",
+    "8-Sep",
+    "9-Sep"
+  ],
+  "weeks": 12,
+  "common_late_panel": true,
+  "pairs": 7,
+  "random_mrr": 0.37040816326530607,
+  "random_recall_at_1": 0.14285714285714285,
+  "random_recall_at_3": 0.42857142857142855,
+  "same_metric_influence_vs_expression": {
+    "ccc": {
+      "delta_mrr": -0.04761904761904762,
+      "ci_low": -0.14285714285714285,
+      "ci_high": 0.0
+    },
+    "pearson": {
+      "delta_mrr": -0.04285714285714286,
+      "ci_low": -0.12857142857142856,
+      "ci_high": 0.0
+    },
+    "cosine": {
+      "delta_mrr": -0.04285714285714286,
+      "ci_low": -0.12857142857142856,
+      "ci_high": 0.0
+    },
+    "euclidean": {
+      "delta_mrr": 0.20238095238095236,
+      "ci_low": -0.01190476190476191,
+      "ci_high": 0.4404761904761905
+    }
+  },
+  "donor_permutation": {
+    "expression/ccc": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.37028333333333335,
+      "p_upper": 0.00019998000199980003
+    },
+    "expression/pearson": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.3703149319727891,
+      "p_upper": 0.00019998000199980003
+    },
+    "expression/cosine": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.3702968367346939,
+      "p_upper": 0.00019998000199980003
+    },
+    "expression/euclidean": {
+      "observed_mrr": 0.5833333333333334,
+      "permutation_mean_mrr": 0.3700356462585034,
+      "p_upper": 0.0007999200079992001
+    },
+    "tf_mrna/ccc": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.37059431972789114,
+      "p_upper": 0.00019998000199980003
+    },
+    "tf_mrna/pearson": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.37059431972789114,
+      "p_upper": 0.00019998000199980003
+    },
+    "tf_mrna/cosine": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.37039051020408165,
+      "p_upper": 0.00019998000199980003
+    },
+    "tf_mrna/euclidean": {
+      "observed_mrr": 0.7976190476190476,
+      "permutation_mean_mrr": 0.3705363605442177,
+      "p_upper": 0.00029997000299970003
+    },
+    "network_target_mrna/ccc": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.3703968707482993,
+      "p_upper": 0.00019998000199980003
+    },
+    "network_target_mrna/pearson": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.370317925170068,
+      "p_upper": 0.00019998000199980003
+    },
+    "network_target_mrna/cosine": {
+      "observed_mrr": 0.9285714285714286,
+      "permutation_mean_mrr": 0.370270306122449,
+      "p_upper": 0.00019998000199980003
+    },
+    "network_target_mrna/euclidean": {
+      "observed_mrr": 0.5833333333333334,
+      "permutation_mean_mrr": 0.3701104081632653,
+      "p_upper": 0.0007999200079992001
+    },
+    "influence/ccc": {
+      "observed_mrr": 0.8809523809523808,
+      "permutation_mean_mrr": 0.37083809523809524,
+      "p_upper": 0.00029997000299970003
+    },
+    "influence/pearson": {
+      "observed_mrr": 0.8857142857142858,
+      "permutation_mean_mrr": 0.3708414285714285,
+      "p_upper": 0.00029997000299970003
+    },
+    "influence/cosine": {
+      "observed_mrr": 0.8857142857142858,
+      "permutation_mean_mrr": 0.3708414285714285,
+      "p_upper": 0.00029997000299970003
+    },
+    "influence/euclidean": {
+      "observed_mrr": 0.7857142857142857,
+      "permutation_mean_mrr": 0.37055,
+      "p_upper": 0.000999900009999
+    }
+  },
+  "network_selected_expression_vs_full_expression": {
+    "tf_mrna/ccc": {
+      "delta_mrr": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "tf_mrna/pearson": {
+      "delta_mrr": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "tf_mrna/cosine": {
+      "delta_mrr": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "tf_mrna/euclidean": {
+      "delta_mrr": 0.21428571428571427,
+      "ci_low": 0.011904761904761902,
+      "ci_high": 0.4404761904761905
+    },
+    "network_target_mrna/ccc": {
+      "delta_mrr": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "network_target_mrna/pearson": {
+      "delta_mrr": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "network_target_mrna/cosine": {
+      "delta_mrr": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "network_target_mrna/euclidean": {
+      "delta_mrr": -3.96508223080413e-18,
+      "ci_low": -0.03571428571428571,
+      "ci_high": 0.035714285714285705
+    }
+  },
+  "external_run": false,
+  "final_lock": false,
+  "sha256": {
+    "counts": "50ed47d4a6d859f94dbe93e2bca16299d3f1d865c0bd5b4160ceb2c8f19b6f2b",
+    "metadata": "146583acadda31455842e9a9581156a4a847e27a0a7823717601b46053785cf0",
+    "manifest": "e8dcc9c0a918c7b4092d975be01d9ae9a9668567a72dc7b78e63bd7793f45195",
+    "network": "5b05a106f7fbbde0ae4e008293e937776feacfdb32229a429bff953359d67fa1",
+    "features": "9ec4e38bab218991d75fafeeb914f63de0c575d4048542a7b1d1833a0c6de3cb",
+    "code": "6b82396f0fd45caa7a0891d21199257f4b8293b5a5a4a23b82f5380f585d8cc5",
+    "endpoints": "c49262f2dcec39d594d30d00b7f97cd900e3187766b89382f7181412aa31e570"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "representation_status": "Unresolved",
+  "patient_source_export_max_absolute_error": 0.0,
+  "raw_ccle_source_export_max_absolute_error": 0.0,
+  "saved_patient_normalization_max_absolute_error": 7.105427357601002e-15,
+  "network_edge_export_identical": true,
+  "network_regulators": 716,
+  "network_targets": 8269,
+  "signed_edges": 32517,
+  "centered_ccle_reproduction": {
+    "compared_features": 589,
+    "compared_samples": 41,
+    "missing_reference_features": [
+      "H2AFY2",
+      "ZNF788P",
+      "ZNF883"
+    ],
+    "missing_reference_samples": [
+      "LN235"
+    ],
+    "median_pearson": 1.0,
+    "median_ccc": 1.0,
+    "max_absolute_error": 1.2008172234345693e-12,
+    "mean_absolute_error": 1.3500774387919624e-15,
+    "median_relative_l2_error": 1.476139083094495e-15,
+    "status": "Partial numeric comparison; not a compatibility acceptance decision"
+  },
+  "uncentered_ccle_reproduction": {
+    "compared_features": 589,
+    "compared_samples": 41,
+    "missing_reference_features": [
+      "H2AFY2",
+      "ZNF788P",
+      "ZNF883"
+    ],
+    "missing_reference_samples": [
+      "LN235"
+    ],
+    "median_pearson": 0.4978343859075042,
+    "median_ccc": 0.4737363149875163,
+    "max_absolute_error": 671.4349282771929,
+    "mean_absolute_error": 1.5879897428306171,
+    "median_relative_l2_error": 0.9091344464499959,
+    "status": "Partial numeric comparison; not a compatibility acceptance decision"
+  },
+  "raw_vs_joint_profiles": {
+    "compared_features": 507,
+    "compared_samples": 42,
+    "missing_reference_features": [
+      "ARNT2",
+      "ATF7IP",
+      "CENPU",
+      "ELF3",
+      "FEZF1",
+      "HIST1H1C",
+      "HOXA1",
+      "HOXA11",
+      "HOXB13",
+      "KLF7",
+      "NFIA",
+      "PHIP",
+      "PLAG1",
+      "PPP3CA",
+      "PRDM16",
+      "RFX8",
+      "RNF14",
+      "SHOX2",
+      "SMAD1",
+      "SOX13",
+      "STK36",
+      "YBX3",
+      "ZFP30",
+      "ZNF181",
+      "ZNF28",
+      "ZNF302",
+      "ZNF311",
+      "ZNF331",
+      "ZNF497",
+      "ZNF529",
+      "ZNF580",
+      "ZNF829"
+    ],
+    "missing_reference_samples": [],
+    "median_pearson": 0.9409901378921801,
+    "median_ccc": 0.9406380408373517,
+    "max_absolute_error": 32.73445273487717,
+    "mean_absolute_error": 0.5430259125668341,
+    "median_relative_l2_error": 0.34067615638600146,
+    "status": "Partial numeric comparison; not a compatibility acceptance decision"
+  },
+  "legacy_imputed_features": [
+    "ARNT2",
+    "ATF7IP",
+    "CENPU",
+    "ELF3",
+    "FEZF1",
+    "HIST1H1C",
+    "HOXA1",
+    "HOXA11",
+    "HOXB13",
+    "KLF7",
+    "NFIA",
+    "PHIP",
+    "PLAG1",
+    "PPP3CA",
+    "PRDM16",
+    "RFX8",
+    "RNF14",
+    "SHOX2",
+    "SMAD1",
+    "SOX13",
+    "STK36",
+    "YBX3",
+    "ZFP30",
+    "ZNF181",
+    "ZNF28",
+    "ZNF302",
+    "ZNF311",
+    "ZNF331",
+    "ZNF497",
+    "ZNF529",
+    "ZNF580",
+    "ZNF829"
+  ],
+  "legacy_imputed_max_absolute_normalized_value": 0.0,
+  "active_vs_joint_top1_preserved": 0.7202233250620348,
+  "active_vs_joint_top5_overlap_mean": 0.8493796526054591,
+  "partial_reproduction_top1_preserved": 1.0,
+  "partial_reproduction_scope": {
+    "features": 504,
+    "models": 41
+  },
+  "location_scale_agreement_median": 0.8485422279434223,
+  "per_profile_z_ccc_vs_pearson_max_difference_production_epsilon": 3.0825308972026733e-10,
+  "single_sample_fixed_ccle_mean_check": {
+    "compared_features": 589,
+    "compared_samples": 1,
+    "missing_reference_features": [],
+    "missing_reference_samples": [],
+    "median_pearson": 1.0,
+    "median_ccc": 1.0,
+    "max_absolute_error": 0.0,
+    "mean_absolute_error": 0.0,
+    "median_relative_l2_error": 0.0,
+    "status": "Partial numeric comparison; not a compatibility acceptance decision"
+  },
+  "paired_metadata": {
+    "GSE141945": {
+      "profiles": 85,
+      "available_profiles": 81,
+      "donors": 14,
+      "exact_atlas_id_overlaps": 0
+    },
+    "GSE303683": {
+      "profiles": 22,
+      "available_profiles": 22,
+      "donors": 11,
+      "exact_atlas_id_overlaps": 0
+    }
+  },
+  "blockers": [
+    "Patient gene expression matrix and centering means not recovered",
+    "Patient expression gene universe and original generating workflow not recovered",
+    "Raw CCLE and stored joint-map model values are not numerically identical",
+    "32 legacy model features are imputed, not measured",
+    "One expression column is NA; LN235 identity linkage unresolved",
+    "Development donor IDH eligibility and cross-study donor identities require clinical verification",
+    "Prior exploratory external analyses require transparent disclosure"
+  ],
+  "external_retrieval_executed": false,
+  "production_assets_modified": false
+}

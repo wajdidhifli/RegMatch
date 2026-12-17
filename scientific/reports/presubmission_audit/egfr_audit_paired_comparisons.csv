@@ -1,0 +1,7 @@
+Primary,Comparator,Delta_BalAcc,Delta_BalAcc_95CI,Delta_LogOR,Delta_LogOR_95CI,McNemar_A_only,McNemar_B_only,McNemar_P
+RegMatch Influence (ccc),Cohort-Z mRNA (Pearson),0.0708333333333333,"[-0.007, +0.146]",0.618052818339248,"[-0.063, +1.311]",30,18,0.11140289106101878
+RegMatch Influence (ccc),Raw mRNA (Pearson),0.099404761904762,"[-0.004, +0.197]",0.8582975500155975,"[-0.064, +1.757]",61,35,0.010345913082728777
+RegMatch Influence (ccc),EGFR-mRNA-Only (Cohort-Z nearest),-0.20178571428571423,"[-0.275, -0.126]",-2.610696271038065,"[-3.734, -1.611]",9,46,4.336383137015787e-07
+RegMatch Influence (culture_debiased),Cohort-Z mRNA (Pearson),0.088095238095238,"[+0.013, +0.166]",0.7836512191729694,"[+0.102, +1.480]",31,17,0.05946337525377034
+RegMatch Influence (culture_debiased),Raw mRNA (Pearson),0.1166666666666667,"[+0.023, +0.211]",1.0212743896765426,"[+0.157, +1.880]",59,31,0.0041651140158244435
+RegMatch Influence (culture_debiased),EGFR-mRNA-Only (Cohort-Z nearest),-0.18452380952380953,"[-0.258, -0.110]",-2.472274588078425,"[-3.587, -1.475]",8,43,6.867117736675254e-07

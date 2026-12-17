@@ -1,0 +1,79 @@
+{
+  "lock_sha256": "8210d8a1774063f732ca4ef79c621791e5f1b45f4c34569862a0f7dd9ce91cf1",
+  "selected_metrics": {
+    "influence": "ccc",
+    "expression": "ccc",
+    "tf_mrna": "ccc"
+  },
+  "external_gse303683": {
+    "n_donors": 11,
+    "random_mrr": 0.2745343040797586,
+    "primary_influence_vs_expression": {
+      "delta_mrr": 0.0051948051948051965,
+      "ci_low": 0.0,
+      "ci_high": 0.01558441558441559
+    },
+    "top10_influence_vs_tf_mrna": {
+      "delta_mrr": 0.43506821461366924,
+      "ci_low": 0.2329791420700512,
+      "ci_high": 0.6350789551357732
+    },
+    "permutations": {
+      "expression/ccc": {
+        "observed_mrr": 0.922077922077922,
+        "permutation_mean_mrr": 0.27453441361668635,
+        "p_upper": 9.999000099990002e-05
+      },
+      "tf_mrna/ccc": {
+        "observed_mrr": 0.9181818181818181,
+        "permutation_mean_mrr": 0.2744771415453234,
+        "p_upper": 9.999000099990002e-05
+      },
+      "network_target_mrna/ccc": {
+        "observed_mrr": 0.922077922077922,
+        "permutation_mean_mrr": 0.2745470756263938,
+        "p_upper": 9.999000099990002e-05
+      },
+      "influence/ccc": {
+        "observed_mrr": 0.9272727272727272,
+        "permutation_mean_mrr": 0.27490745769382136,
+        "p_upper": 9.999000099990002e-05
+      },
+      "influence/spearman": {
+        "observed_mrr": 0.9272727272727272,
+        "permutation_mean_mrr": 0.27492414600550963,
+        "p_upper": 9.999000099990002e-05
+      },
+      "influence/salience_weighted": {
+        "observed_mrr": 0.787878787878788,
+        "permutation_mean_mrr": 0.2750421103896104,
+        "p_upper": 9.999000099990002e-05
+      },
+      "influence_top_10/ccc": {
+        "observed_mrr": 0.8112947658402203,
+        "permutation_mean_mrr": 0.2743754083038174,
+        "p_upper": 9.999000099990002e-05
+      },
+      "tf_mrna_top_10/ccc": {
+        "observed_mrr": 0.37622655122655113,
+        "permutation_mean_mrr": 0.27587345894004983,
+        "p_upper": 0.09869013098690131
+      }
+    }
+  },
+  "mixed_cross_platform_22donors": {
+    "n_donors": 22,
+    "shared_genes": 16874,
+    "random_mrr": 0.16776423864623977,
+    "influence_vs_expression_ccc": {
+      "delta_mrr": -0.10104781582054306,
+      "ci_low": -0.21704545454545457,
+      "ci_high": -0.0025974025974025983
+    },
+    "top10_influence_vs_tf_mrna": {
+      "delta_mrr": 0.05059687786960514,
+      "ci_low": -0.14269455922865015,
+      "ci_high": 0.24935524071887707
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "n_atlas_patients": 1612,
+  "unified_pool_counts": {
+    "Cell Line": 42,
+    "PDX": 66,
+    "Organoid": 11,
+    "Total": 119
+  },
+  "measured_tf_counts": {
+    "CCLE_published": 539,
+    "CCLE_reconstructed_min2": 507,
+    "CCLE_reconstructed_min1": 536,
+    "Mayo_PDX_reconstructed_min2": 505,
+    "GSE141945_GBO_reconstructed_min2": 518,
+    "Common_PDX_and_GBO": 505,
+    "Common_All_Three_Reconstructed": 500
+  },
+  "size_matched_11_11_11_top1_shares": {
+    "ccc": {
+      "CCLE_mean_pct": 15.214640198511164,
+      "PDX_mean_pct": 35.883064516129025,
+      "GBO_mean_pct": 48.9022952853598
+    },
+    "pearson": {
+      "CCLE_mean_pct": 27.134925558312656,
+      "PDX_mean_pct": 31.462158808933005,
+      "GBO_mean_pct": 41.40291563275434
+    },
+    "spearman": {
+      "CCLE_mean_pct": 24.59894540942928,
+      "PDX_mean_pct": 32.981079404466506,
+      "GBO_mean_pct": 42.419975186104224
+    }
+  },
+  "when_non_ccle_wins_ccc_fraction_where_some_ccle_has_higher_pearson": 0.21224773834377175,
+  "patient_max_medians": {
+    "CCC_CCLE": 0.2155782101283999,
+    "CCC_PDX": 0.2810555585991309,
+    "CCC_GBO": 0.217686713842743,
+    "Rho_CCLE": 0.257922393893612,
+    "Rho_PDX": 0.28555626426014785,
+    "Rho_GBO": 0.21903202845718178
+  },
+  "drift_axis_119_vs_42_cosine": 0.7655610734760562,
+  "drift_axis_119_l2": 2.7594290488382214,
+  "drift_axis_42_l2": 4.016232387609879,
+  "shipped_reconstruction_exact_match": {
+    "mayo_max_abs_diff": 1.7763568394002505e-15,
+    "gbo_max_abs_diff": 4.440892098500626e-16
+  }
+}

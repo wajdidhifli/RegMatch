@@ -1,0 +1,78 @@
+Model,Model_Type,Source,Study,WHO_Class,EGFR_CNA
+Mayo-PDX-Sarkaria-3,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-5,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-6,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-8,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-10,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-12,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-14,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-22,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Gliosarcoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-26,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-28,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Gliosarcoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-34,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-38,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-39,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-40,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-43,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-44,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-46,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-59,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-61,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-63,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-67,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-75,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-76,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-80,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-91,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-84,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-85,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-102,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-108,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-110,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma with primitive neuronal component, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-116,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-117,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-118,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-120,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-122,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-123,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-126,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-129,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-132,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-137,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-148,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-155,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtpye",Amplified
+Mayo-PDX-Sarkaria-156,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-161,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Gliosarcoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-164,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-mutant",Not Amplified
+Mayo-PDX-Sarkaria-174,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-184,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-192,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-195,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-200,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-201,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-206,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-209,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-215,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-228,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-229,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-231,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-232,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-238,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-242,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-245,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-280A,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Amplified
+Mayo-PDX-Sarkaria-64,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-150,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-115,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+Mayo-PDX-Sarkaria-134,PDX,Mayo Clinic PDX (Vaubel et al. 2020; reconstructed RNA-seq influence),gbm_mayo_pdx_sarkaria_2019,"Glioblastoma, IDH-wildtype",Not Amplified
+7788ANT_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+7790_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+7803_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+7867_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+7884F_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+7930_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+7955_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+7966_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+8017_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+8032_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944
+8036_2wk,Organoid,Jacob et al. Cell 2020 GBO 2wk (reconstructed RNA-seq influence),GSE141945,GBM Organoid (2wk),See WES GSE141944

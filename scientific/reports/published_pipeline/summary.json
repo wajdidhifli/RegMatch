@@ -1,0 +1,28 @@
+{
+  "published_minimum_target_group_size": 5,
+  "stored_programs": 8269,
+  "unique_program_per_target": true,
+  "stored_adjacency_equals_program_membership": true,
+  "TFs_with_five_targets_per_sign_in_stored_network": 388,
+  "TFs_requiring_target_supplementation": 151,
+  "target_memberships_needed_to_reach_five": 344,
+  "initial_alternative_programs_recovered": false,
+  "missing_Gill_network_targets": 1439,
+  "structurally_predictable_missing_targets": 650,
+  "missing_targets_not_measured_in_reference": 729,
+  "synthetic_prediction_max_error_against_original_LatNet_R": 3.1086244689504383e-15,
+  "CCLE_diagnostic_genes_attempted": 650,
+  "CCLE_diagnostic_genes_completing_all_folds": 650,
+  "patient_expression_prediction_applied": false,
+  "publication_space_compatibility": "Unresolved",
+  "target_supplementation_implemented": false,
+  "production_changed": false,
+  "external_retrieval_run": false,
+  "sha256": {
+    "scientific/scripts/audit_published_pipeline.py": "201c36be0dabe3e94340abc4cc5ac92a81d0b5a5c5a2302b2a09c5ec6ff2fa16",
+    "scientific/reconstruction/latnet.py": "b57c366c3102feeaf1c607cdf0235cf1f02dd54d4a70f5bf0e4072dea527d17b",
+    "scientific/sources/published_methods/LatNet.R": "8907456f8e481af1d2abf968371c99ce35486f0c662c6ecc343665db2d1add21",
+    "scientific/reports/published_pipeline/stored_regulatory_programs.csv": "90c36c8a8773ccb906c0fad94b5ad0781a8e2841923e9f455b0e5f9e1a109602",
+    "scientific/reports/g1/r_assets/ccle_expression.csv": "6438988304ba833dc9e6d4a8c43e57ce872f1a5ea6c949fc527877db3cd846e7"
+  }
+}

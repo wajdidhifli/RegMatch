@@ -1,0 +1,615 @@
+Sample,Claimed_model_type,Title,Source,Reason,Disposition
+GSM4144631,Organoid,PTID1_Enrollment_PAXgene,PAXgene from PTID1 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144632,Organoid,PTID1_Visit2_PAXgene,PAXgene from PTID1 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144633,Organoid,PTID2_Enrollment_PAXgene,PAXgene from PTID2 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144634,Organoid,PTID2_Visit2_PAXgene,PAXgene from PTID2 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144635,Organoid,PTID3_Enrollment_PAXgene,PAXgene from PTID3 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144636,Organoid,PTID3_Visit2_PAXgene,PAXgene from PTID3 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144637,Organoid,PTID4_Enrollment_PAXgene,PAXgene from PTID4 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144638,Organoid,PTID4_Visit2_PAXgene,PAXgene from PTID4 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144639,Organoid,PTID5_Enrollment_PAXgene,PAXgene from PTID5 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144640,Organoid,PTID5_Visit2_PAXgene,PAXgene from PTID5 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144641,Organoid,PTID6_Enrollment_PAXgene,PAXgene from PTID6 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144642,Organoid,PTID6_Visit2_PAXgene,PAXgene from PTID6 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144643,Organoid,PTID7_Enrollment_PAXgene,PAXgene from PTID7 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144644,Organoid,PTID7_Visit2_PAXgene,PAXgene from PTID7 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144645,Organoid,PTID8_Enrollment_PAXgene,PAXgene from PTID8 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144646,Organoid,PTID8_Visit2_PAXgene,PAXgene from PTID8 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144647,Organoid,PTID1_Enrollment_Duodenal,Duodenal from PTID1 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144648,Organoid,PTID1_Visit2_Duodenal,Duodenal from PTID1 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144649,Organoid,PTID2_Enrollment_Duodenal,Duodenal from PTID2 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144650,Organoid,PTID2_Visit2_Duodenal,Duodenal from PTID2 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144651,Organoid,PTID3_Enrollment_Duodenal,Duodenal from PTID3 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144652,Organoid,PTID3_Visit2_Duodenal,Duodenal from PTID3 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144653,Organoid,PTID4_Enrollment_Duodenal,Duodenal from PTID4 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144654,Organoid,PTID4_Visit2_Duodenal,Duodenal from PTID4 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144655,Organoid,PTID5_Enrollment_Duodenal,Duodenal from PTID5 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144656,Organoid,PTID5_Visit2_Duodenal,Duodenal from PTID5 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144657,Organoid,PTID6_Enrollment_Duodenal,Duodenal from PTID6 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144658,Organoid,PTID6_Visit2_Duodenal,Duodenal from PTID6 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144659,Organoid,PTID7_Enrollment_Duodenal,Duodenal from PTID7 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144660,Organoid,PTID7_Visit2_Duodenal,Duodenal from PTID7 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144661,Organoid,PTID8_Enrollment_Duodenal,Duodenal from PTID8 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144662,Organoid,PTID8_Visit2_Duodenal,Duodenal from PTID8 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144663,Organoid,PTID1_Enrollment_PBMC,PBMC from PTID1 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144664,Organoid,PTID1_Visit2_PBMC,PBMC from PTID1 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144665,Organoid,PTID2_Enrollment_PBMC,PBMC from PTID2 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144666,Organoid,PTID2_Visit2_PBMC,PBMC from PTID2 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144667,Organoid,PTID3_Enrollment_PBMC,PBMC from PTID3 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144668,Organoid,PTID3_Visit2_PBMC,PBMC from PTID3 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144669,Organoid,PTID4_Enrollment_PBMC,PBMC from PTID4 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144670,Organoid,PTID4_Visit2_PBMC,PBMC from PTID4 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144671,Organoid,PTID5_Enrollment_PBMC,PBMC from PTID5 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144672,Organoid,PTID5_Visit2_PBMC,PBMC from PTID5 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144673,Organoid,PTID6_Enrollment_PBMC,PBMC from PTID6 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144674,Organoid,PTID6_Visit2_PBMC,PBMC from PTID6 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144675,Organoid,PTID7_Enrollment_PBMC,PBMC from PTID7 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144676,Organoid,PTID7_Visit2_PBMC,PBMC from PTID7 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144677,Organoid,PTID8_Enrollment_PBMC,PBMC from PTID8 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144678,Organoid,PTID8_Visit2_PBMC,PBMC from PTID8 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144679,Organoid,PTID1_Enrollment_Rectal,Rectal from PTID1 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144680,Organoid,PTID1_Visit2_Rectal,Rectal from PTID1 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144681,Organoid,PTID2_Enrollment_Rectal,Rectal from PTID2 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144682,Organoid,PTID2_Visit2_Rectal,Rectal from PTID2 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144683,Organoid,PTID3_Enrollment_Rectal,Rectal from PTID3 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144684,Organoid,PTID3_Visit2_Rectal,Rectal from PTID3 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144685,Organoid,PTID4_Enrollment_Rectal,Rectal from PTID4 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144686,Organoid,PTID4_Visit2_Rectal,Rectal from PTID4 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144687,Organoid,PTID5_Enrollment_Rectal,Rectal from PTID5 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144688,Organoid,PTID5_Visit2_Rectal,Rectal from PTID5 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144689,Organoid,PTID6_Enrollment_Rectal,Rectal from PTID6 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144690,Organoid,PTID6_Visit2_Rectal,Rectal from PTID6 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144691,Organoid,PTID7_Enrollment_Rectal,Rectal from PTID7 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144692,Organoid,PTID7_Visit2_Rectal,Rectal from PTID7 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144693,Organoid,PTID8_Enrollment_Rectal,Rectal from PTID8 at Enrollment,Non-brain blood/gastrointestinal specimens,Excluded
+GSM4144694,Organoid,PTID8_Visit2_Rectal,Rectal from PTID8 at Visit2,Non-brain blood/gastrointestinal specimens,Excluded
+GSM2899178,PDX,900_00_1961,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899179,PDX,900_00_5308,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899180,PDX,900_00_5382,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899181,PDX,900_00_5385,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899182,PDX,900_00_5459,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899183,PDX,900_00_5468,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899184,PDX,900_00_5477,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899185,PDX,900_00_5545,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899186,PDX,900_00_5549,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899187,PDX,E09212,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899188,PDX,E09231,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899189,PDX,E09239,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899190,PDX,E09296,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899191,PDX,E09393,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899192,PDX,E09398,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899193,PDX,E09408,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899194,PDX,E09471,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899195,PDX,E09515,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899196,PDX,E09531,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899197,PDX,E09542,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899198,PDX,E09673,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899199,PDX,E09743,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899200,PDX,E09797,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899201,PDX,E09801,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899202,PDX,E09811,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899203,PDX,E09818,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899204,PDX,E09819,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899205,PDX,E09826,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899206,PDX,E09855,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899207,PDX,E09892,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899208,PDX,E09914,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899209,PDX,E09920,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899210,PDX,E09921,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899211,PDX,E09948,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899212,PDX,E09959,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899213,PDX,E09966,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899214,PDX,E09997,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899215,PDX,E10025,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899216,PDX,E10062,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899217,PDX,E10103,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899218,PDX,E10105,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899219,PDX,E10138,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899220,PDX,E10162,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899221,PDX,E10182,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899222,PDX,E10192,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899223,PDX,E10196,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899224,PDX,E10216,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899225,PDX,E10248,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899226,PDX,E10285,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899227,PDX,E10286,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899228,PDX,E10299,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899229,PDX,E10362,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899230,PDX,E10482,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899231,PDX,E10483,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899232,PDX,E10540,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899233,PDX,E10556,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899234,PDX,E10615,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899235,PDX,E10645,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899236,PDX,E10710,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899237,PDX,HF0017,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899238,PDX,HF0022,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899239,PDX,HF0026,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899240,PDX,HF0087,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899241,PDX,HF0089,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899242,PDX,HF0108,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899243,PDX,HF0152,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899244,PDX,HF0223,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899245,PDX,HF0244,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899246,PDX,HF0252,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899247,PDX,HF0305,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899248,PDX,HF0316,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899249,PDX,HF0329,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899250,PDX,HF0332,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899251,PDX,HF0434,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899252,PDX,HF0435,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899253,PDX,HF0450,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899254,PDX,HF0488,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899255,PDX,HF0491,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899256,PDX,HF0606,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899257,PDX,HF0608,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899258,PDX,HF0639,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899259,PDX,HF0670,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899260,PDX,HF0702,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899261,PDX,HF0726,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899262,PDX,HF0757,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899263,PDX,HF0778,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899264,PDX,HF0802,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899265,PDX,HF0822,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899266,PDX,HF0844,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899267,PDX,HF0850,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899268,PDX,HF0855,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899269,PDX,HF0899,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899270,PDX,HF0914,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899271,PDX,HF0931,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899272,PDX,HF0936,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899273,PDX,HF0953,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899274,PDX,HF0954.2,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899275,PDX,HF0966,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899276,PDX,HF0975,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899277,PDX,HF0982,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899278,PDX,HF1000,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899279,PDX,HF1032,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899280,PDX,HF1136,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899281,PDX,HF1150,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899282,PDX,HF1156,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899283,PDX,HF1185,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899284,PDX,HF1186,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899285,PDX,HF1232,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899286,PDX,HF1235,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899287,PDX,HF1242,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899288,PDX,HF1246,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899289,PDX,HF1255,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899290,PDX,HF1280,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899291,PDX,HF1286,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899292,PDX,HF1295,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899293,PDX,HF1316,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899294,PDX,HF1319,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899295,PDX,HF1325,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899296,PDX,HF1334,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899297,PDX,HF1344,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899298,PDX,HF1345,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899299,PDX,HF1366,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899300,PDX,HF1380,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899301,PDX,HF1381,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899302,PDX,HF1407,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899303,PDX,HF1409,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899304,PDX,HF1442,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899305,PDX,HF1475,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899306,PDX,HF1489,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899307,PDX,HF1490,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899308,PDX,HF1494,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899309,PDX,HF1511,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899310,PDX,HF1551,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899311,PDX,HF1568,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899312,PDX,HF1581,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899313,PDX,HF1587,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899314,PDX,HF1588,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899315,PDX,HF1606,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899316,PDX,HF1613,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899317,PDX,HF1677,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899318,PDX,HF1708,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899319,PDX,MD547038,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899320,PDX,MD548092,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899321,PDX,MD548457,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899322,PDX,MD550239,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899323,PDX,MD550715,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899324,PDX,MD554082,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899325,PDX,MD570013,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899326,PDX,900_00_53_32,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899327,PDX,900_00_5316,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899328,PDX,900_00_5317,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899329,PDX,900_00_5338,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899330,PDX,900_00_5342,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899331,PDX,900_00_5346,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899332,PDX,900_00_5379,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899333,PDX,900_00_5381,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899334,PDX,900_00_5384,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899335,PDX,900_00_5396,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899336,PDX,900_00_5404,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899337,PDX,900_00_5404_B,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899338,PDX,900_00_5413,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899339,PDX,900_00_5414,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899340,PDX,900_00_5445,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899341,PDX,900_00_5458,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899342,PDX,900_00_5462,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899343,PDX,900_00_5488,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899344,PDX,900_00_5489,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899345,PDX,900_00_5540,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899346,PDX,900_00_5541,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899347,PDX,900_00_5542,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899348,PDX,900_00_5543,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899349,PDX,900_00_5544,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899350,PDX,900_00_5546,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899351,PDX,900_00_5548,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899352,PDX,900_00_5551,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899353,PDX,900_00_5554,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899354,PDX,900_0052_99,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899355,PDX,900_0053_03,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899356,PDX,E09137,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899357,PDX,E09138,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899358,PDX,E09139,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899359,PDX,E09192,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899360,PDX,E09214,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899361,PDX,E09233,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899362,PDX,E09278,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899363,PDX,E09331,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899364,PDX,E09348,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899365,PDX,E09369,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899366,PDX,E09405,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899367,PDX,E09430,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899368,PDX,E09449,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899369,PDX,E09451,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899370,PDX,E09454,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899371,PDX,E09478,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899372,PDX,E09483,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899373,PDX,E09489,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899374,PDX,E09535,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899375,PDX,E09569,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899376,PDX,E09601,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899377,PDX,E09602,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899378,PDX,E09605,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899379,PDX,E09606,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899380,PDX,E09610,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899381,PDX,E09615,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899382,PDX,E09622,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899383,PDX,E09623,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899384,PDX,E09624,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899385,PDX,E09647,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899386,PDX,E09649,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899387,PDX,E09654,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899388,PDX,E09655,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899389,PDX,E09670,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899390,PDX,E09680,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899391,PDX,E09690,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899392,PDX,E09698,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899393,PDX,E09722,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899394,PDX,E09730,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899395,PDX,E09740,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899396,PDX,E09742,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899397,PDX,E09744,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899398,PDX,E09752,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899399,PDX,E09756,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899400,PDX,E09759,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899401,PDX,E09782,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899402,PDX,E09786,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899403,PDX,E09787,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899404,PDX,E09791,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899405,PDX,E09800,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899406,PDX,E09802,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899407,PDX,E09810,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899408,PDX,E09825,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899409,PDX,E09829,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899410,PDX,E09832,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899411,PDX,E09833,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899412,PDX,E09842,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899413,PDX,E09846,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899414,PDX,E09847,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899415,PDX,E09852,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899416,PDX,E09857,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899417,PDX,E09862,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899418,PDX,E09906,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899419,PDX,E09907,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899420,PDX,E09917,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899421,PDX,E09930,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899422,PDX,E09938,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899423,PDX,E09951,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899424,PDX,E09956,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899425,PDX,E09967,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899426,PDX,E10002,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899427,PDX,E10012,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899428,PDX,E10013,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899429,PDX,E10016,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899430,PDX,E10026,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899431,PDX,E10029,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899432,PDX,E10031,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899433,PDX,E10041,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899434,PDX,E10077,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899435,PDX,E10102,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899436,PDX,E10110,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899437,PDX,E10140,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899438,PDX,E10144,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899439,PDX,E10158,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899440,PDX,E10172,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899441,PDX,E10184,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899442,PDX,E10191,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899443,PDX,E10193,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899444,PDX,E10203,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899445,PDX,E10211,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899446,PDX,E10226,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899447,PDX,E10227,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899448,PDX,E10249,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899449,PDX,E10250,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899450,PDX,E10252,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899451,PDX,E10258,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899452,PDX,E10262,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899453,PDX,E10264,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899454,PDX,E10267,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899455,PDX,E10271,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899456,PDX,E10284,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899457,PDX,E10290,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899458,PDX,E10292,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899459,PDX,E10300,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899460,PDX,E10305,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899461,PDX,E10306,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899462,PDX,E10312,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899463,PDX,E10313,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899464,PDX,E10318,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899465,PDX,E10433,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899466,PDX,E10444,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899467,PDX,E10462,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899468,PDX,E10488,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899469,PDX,E10512,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899470,PDX,E10514,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899471,PDX,E10551,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899472,PDX,E10596,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899473,PDX,E10662,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899474,PDX,E10662_duplicate,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899475,PDX,E50057,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899476,PDX,E50074,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899477,PDX,E50091,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899478,PDX,E50123,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899479,PDX,HF0024,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899480,PDX,HF0031,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899481,PDX,HF0048,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899482,PDX,HF0050,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899483,PDX,HF0066,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899484,PDX,HF0138,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899485,PDX,HF0142,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899486,PDX,HF0180,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899487,PDX,HF0212,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899488,PDX,HF0268,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899489,PDX,HF0300.3,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899490,PDX,HF0408,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899491,PDX,HF0442.5,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899492,PDX,HF0445,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899493,PDX,HF0505,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899494,PDX,HF0520,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899495,PDX,HF0543,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899496,PDX,HF0583,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899497,PDX,HF0627,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899498,PDX,HF0654,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899499,PDX,HF0790,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899500,PDX,HF0891,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899501,PDX,HF0894,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899502,PDX,HF0963,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899503,PDX,HF0986,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899504,PDX,HF0990,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899505,PDX,HF0992,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899506,PDX,HF0996,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899507,PDX,HF1058,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899508,PDX,HF1077,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899509,PDX,HF1078,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899510,PDX,HF1097,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899511,PDX,HF1122,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899512,PDX,HF1137,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899513,PDX,HF1139,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899514,PDX,HF1178,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899515,PDX,HF1191,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899516,PDX,HF1220,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899517,PDX,HF1262,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899518,PDX,HF1269,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899519,PDX,HF1292,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899520,PDX,HF1297,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899521,PDX,HF1318,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899522,PDX,HF1338,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899523,PDX,HF1356,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899524,PDX,HF1382,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899525,PDX,HF1397,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899526,PDX,HF1469,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899527,PDX,HF1492,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899528,PDX,HF1509,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899529,PDX,HF1517,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899530,PDX,HF1534,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899531,PDX,HF1538,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899532,PDX,HF1540,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899533,PDX,HF1585,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899534,PDX,HF1589,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899535,PDX,HF1608,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899536,PDX,HF1618,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899537,PDX,HF1628,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899538,PDX,HF1640,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899539,PDX,HF1667,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899540,PDX,HF1671,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899541,PDX,MD545226,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899542,PDX,MD602958,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899543,PDX,MD607103,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899544,PDX,MD607216,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899545,PDX,MD608660,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899546,PDX,MD621233,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899547,PDX,E09262,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899548,PDX,E09289,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899549,PDX,E09334,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899550,PDX,E09358,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899551,PDX,E09394,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899552,PDX,E09440,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899553,PDX,E09511,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899554,PDX,E09688,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899555,PDX,E09848,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899556,PDX,E10690,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899557,PDX,HF0183,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899558,PDX,HF0088,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899559,PDX,HF0120,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899560,PDX,HF0131,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899561,PDX,HF0137,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899562,PDX,HF0151,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899563,PDX,HF0163,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899564,PDX,HF0171,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899565,PDX,HF0178,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899566,PDX,HF0211,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899567,PDX,HF0232,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899568,PDX,HF0295,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899569,PDX,HF0303,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899570,PDX,HF0377,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899571,PDX,HF0383,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899572,PDX,HF0467,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899573,PDX,HF0512,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899574,PDX,HF0523,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899575,PDX,HF0526,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899576,PDX,HF0533,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899577,PDX,HF0593,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899578,PDX,HF0616,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899579,PDX,NT1,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899580,PDX,NT2,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899581,PDX,NT3,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899582,PDX,NT4,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899583,PDX,NT5,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899584,PDX,NT6,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899585,PDX,NT7,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899586,PDX,900_00_5341,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899587,PDX,900_00_5345,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899588,PDX,900_00_5380,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899589,PDX,900_00_5412,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899590,PDX,900_00_5476,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899591,PDX,900_00_5547,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899592,PDX,900_00_5550,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899593,PDX,900_00_5552,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899594,PDX,E08021,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899595,PDX,E09419,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899596,PDX,E09448,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899597,PDX,E09503,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899598,PDX,E09513,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899599,PDX,E09645,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899600,PDX,E09656,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899601,PDX,E09661,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899602,PDX,E09664,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899603,PDX,E09681,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899604,PDX,E09699,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899605,PDX,E09755,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899606,PDX,E09804,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899607,PDX,E09858,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899608,PDX,E09860,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899609,PDX,E09867,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899610,PDX,E09890,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899611,PDX,E09893,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899612,PDX,E09937,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899613,PDX,E09949,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899614,PDX,E09988,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899615,PDX,E10001,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899616,PDX,E10011,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899617,PDX,E10021,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899618,PDX,E10054,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899619,PDX,E10072,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899620,PDX,E10097,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899621,PDX,E10163,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899622,PDX,E10278,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899623,PDX,E10470,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899624,PDX,E10691,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899625,PDX,HF0184,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899626,PDX,HF0218,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899627,PDX,HF0251,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899628,PDX,HF0285,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899629,PDX,HF0291,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899630,PDX,HF0327,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899631,PDX,HF0460,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899632,PDX,HF0510,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899633,PDX,HF0599,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899634,PDX,HF0816,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899635,PDX,HF0828,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899636,PDX,HF0835,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899637,PDX,HF0897,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899638,PDX,HF0920,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899639,PDX,HF0960,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899640,PDX,HF0962,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899641,PDX,HF1057,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899642,PDX,HF1090,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899643,PDX,HF1167,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899644,PDX,HF1227,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899645,PDX,HF1357,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899646,PDX,HF1458,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899647,PDX,HF1487,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899648,PDX,HF1493,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899649,PDX,HF1502,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899650,PDX,HF1702,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899651,PDX,MD508984,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899652,PDX,MD549279,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899653,PDX,900_00_5315,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899654,PDX,E07733,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899655,PDX,E09151,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899656,PDX,E09167,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899657,PDX,E09238,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899658,PDX,E09263,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899659,PDX,E09264,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899660,PDX,E09378,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899661,PDX,E09494,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899662,PDX,E09495,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899663,PDX,E09546,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899664,PDX,E09587,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899665,PDX,E09595,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899666,PDX,E09611,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899667,PDX,E09629,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899668,PDX,E09641,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899669,PDX,E09644,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899670,PDX,E09657,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899671,PDX,E09704,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899672,PDX,E09708,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899673,PDX,E09770,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899674,PDX,E09774,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899675,PDX,E09868,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899676,PDX,E09885,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899677,PDX,E09888,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899678,PDX,E09894,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899679,PDX,E09899,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899680,PDX,E09900,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899681,PDX,E09910,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899682,PDX,E09916,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899683,PDX,E09922,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899684,PDX,E09923,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899685,PDX,E09924,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899686,PDX,E09928,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899687,PDX,E09935,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899688,PDX,E09945,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899689,PDX,E09955,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899690,PDX,E09958,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899691,PDX,E09963,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899692,PDX,E09964,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899693,PDX,E09965,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899694,PDX,E09971,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899695,PDX,E09975,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899696,PDX,E09978,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899697,PDX,E09982,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899698,PDX,E09985,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899699,PDX,E09989,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899700,PDX,E09990,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899701,PDX,E09993,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899702,PDX,E09996,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899703,PDX,E09998,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899704,PDX,E10003,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899705,PDX,E10008,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899706,PDX,E10019,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899707,PDX,E10022,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899708,PDX,E10023,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899709,PDX,E10024,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899710,PDX,E10027,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899711,PDX,E10030,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899712,PDX,E10036,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899713,PDX,E10037,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899714,PDX,E10038,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899715,PDX,E10044,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899716,PDX,E10058,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899717,PDX,E10059,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899718,PDX,E10067,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899719,PDX,MD552910,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899720,PDX,E09137_duplicate,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899721,PDX,E09278_duplicate,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899722,PDX,E09833_duplicate,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899723,PDX,E09907_duplicate,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899724,PDX,E10252_duplicate B,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899725,PDX,E10252_duplicate C_NT,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899726,PDX,E10252_duplicate C_T,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded
+GSM2899727,PDX,E09263_duplicate,brain,Mixed human glioma/normal cohort; xenograft provenance not established,Excluded

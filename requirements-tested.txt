@@ -1,0 +1,12 @@
+numpy==2.0.2
+pandas==2.2.3
+scipy==1.15.2
+matplotlib==3.10.0
+seaborn==0.13.2
+streamlit==1.41.1
+openpyxl==3.1.5
+pytest==8.3.4
+scikit-learn==1.6.1
+numba==0.60.0
+umap-learn==0.5.7
+requests==2.32.5

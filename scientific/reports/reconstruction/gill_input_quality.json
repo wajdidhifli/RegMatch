@@ -1,0 +1,35 @@
+[
+  {
+    "file": "GSE59612_contrast-enhancing_glioma_FPKM.txt.gz",
+    "source_sha256": "31c133e6001a7f1a5516997bfd301a3798c0c789163e0d94aa7b91df0e4e0adc",
+    "rows": 55941,
+    "profiles": 39,
+    "duplicate_symbol_rows": 6370,
+    "nonnumeric_cells": [
+      {
+        "row": 18491,
+        "gene": "TRAV14",
+        "sample": "PC124",
+        "value": "DV4.1"
+      },
+      {
+        "row": 18491,
+        "gene": "TRAV14",
+        "sample": "JJ035",
+        "value": "DV4.1"
+      }
+    ],
+    "unambiguous_finite_gene_rows": 49570,
+    "coverage_audit_policy": "exclude all duplicated symbols and nonfinite rows; not adopted as final preprocessing"
+  },
+  {
+    "file": "GSE59612_non-enhancing_glioma_FPKM.txt.gz",
+    "source_sha256": "60decb5c0eda7b6e8bb1f49dd0130d9f0b9a923104843fc1198794f9871b361a",
+    "rows": 55937,
+    "profiles": 36,
+    "duplicate_symbol_rows": 6368,
+    "nonnumeric_cells": [],
+    "unambiguous_finite_gene_rows": 49569,
+    "coverage_audit_policy": "exclude all duplicated symbols and nonfinite rows; not adopted as final preprocessing"
+  }
+]
