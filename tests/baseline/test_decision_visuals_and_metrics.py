@@ -216,9 +216,9 @@ def test_mixed_panel_compatibility_notice_triggers_only_when_regimes_mix():
     # Mixing published Cell Line with reconstructed PDX/Organoid MUST warn
     ccc_warn = mixed_panel_compatibility_notice(merged_meta, ["Cell Line", "PDX", "Organoid"], "ccc")
     assert ccc_warn is not None
-    assert "Exploratory mixed-panel ranking" in ccc_warn
-    assert "10.9%" in ccc_warn and "Pearson" in ccc_warn
+    assert "Exploratory mixed-panel mode" in ccc_warn
+    assert "Pearson" in ccc_warn and "Model Type" in ccc_warn
 
     euc_warn = mixed_panel_compatibility_notice(merged_meta, ["Cell Line", "PDX"], "euclidean")
     assert euc_warn is not None
-    assert "0% Top-1/Top-5" in euc_warn
+    assert "Euclidean" in euc_warn and "Pearson" in euc_warn

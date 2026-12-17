@@ -502,7 +502,7 @@ def public_model_metadata(metadata):
 
 
 def mixed_panel_compatibility_notice(reference_meta, selected_models, ras_metric="ccc"):
-    """Return an exploratory compatibility warning when published and reconstructed regimes are mixed."""
+    """Return a concise exploratory notice when published and reconstructed regimes are mixed."""
     if reference_meta is None or "Model_Type" not in reference_meta.columns:
         return None
     active_types = set(selected_models or []) & set(reference_meta["Model_Type"].dropna().unique())
@@ -512,26 +512,21 @@ def mixed_panel_compatibility_notice(reference_meta, selected_models, ras_metric
         return None
     metric = str(ras_metric).lower()
     if metric == "euclidean":
-        extra = (
-            " Under Euclidean distance, CCLE's larger L2 norm eliminates 2D cell lines completely "
-            "(0% Top-1/Top-5 in the 1,612-patient audit); switch to Pearson or filter by Model Type."
+        return (
+            "Exploratory mixed-panel mode: Euclidean distance is sensitive to scale differences between "
+            "published CCLE cell lines and reconstructed PDX/organoid profiles. Switch to Pearson correlation "
+            "or filter by Model Type for within-panel comparisons."
         )
-    elif metric in {"ccc", "weighted_cosine"}:
-        extra = (
-            " Under CCC, this scale asymmetry shifts Top-1 share toward PDX/GBO (10.9% CCLE vs. 29.8% "
-            "under scale-invariant Pearson); inspect Pearson (ρ) or filter by Model Type for within-regime rankings."
-        )
-    else:
-        extra = (
-            " Scale-invariant metrics reduce the dispersion offset, but absolute cross-panel rank "
-            "remains exploratory; filter by Model Type for within-regime rankings."
+    if metric in {"ccc", "weighted_cosine"}:
+        return (
+            "Exploratory mixed-panel mode: published CCLE cell lines and reconstructed PDX/organoid profiles "
+            "differ in score dispersion, which can affect CCC rankings across panels. Use Pearson correlation "
+            "or filter by Model Type for within-panel comparisons."
         )
     return (
-        "Exploratory mixed-panel ranking: combining published-space CCLE baselines "
-        "(539/539 TFs; median SD 1.80× atlas, median Cb 0.85; GRN inference panel) with reconstructed "
-        "RNA-seq PDX/Organoid profiles (505–518/539 measured TFs; median SD 1.07–1.11×, Cb 0.99). "
-        "Missing-TF median filling has minimal impact (rank ρ = 0.9993), but cross-panel dispersion "
-        "differs systematically." + extra
+        "Exploratory mixed-panel mode: combining published CCLE cell lines with reconstructed PDX/organoid "
+        "profiles. Scale-invariant metrics reduce cross-panel offset, or filter by Model Type for "
+        "within-panel comparisons."
     )
 
 
