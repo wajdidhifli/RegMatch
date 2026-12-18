@@ -47,7 +47,10 @@ patient_subtypes_pam.csv
 # Internal working logs, R dumps, and local-path manifests under scientific/
 scientific/*.rtf
 scientific/**/*.md
+!scientific/reports/tcga_pdx_multialteration/PROTOCOL.md
+!scientific/reports/mayo_pdx_growth_kinetics/PROTOCOL.md
 scientific/**/*.txt
+scientific/reports/mayo_pdx_growth_kinetics/mayo_62_pdx_growth_dataset.csv
 scientific/manifests/asset_hashes.csv
 scientific/reports/g1/history_search.json
 scientific/reports/g1/prior_external_exposure.json

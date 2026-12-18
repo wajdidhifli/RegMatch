@@ -1,0 +1,7 @@
+Outcome,Predictor,TopQ_N,TopQ_Median_Days,TopQ_IQR_Days,BotQ_N,BotQ_Median_Days,BotQ_IQR_Days,Delta_Median_Top_minus_Bot,MannWhitney_p_two_sided
+Days to Moribund Orthotopic [Primary],RegMatch Cell-Cycle Influence (7 TFs),16,50.5,"[37.5, 67.5]",16,80.0,"[67.5, 92.5]",-29.5,0.010791428435159088
+Days to Moribund Orthotopic [Primary],7-TF Cell-Cycle mRNA (mean Z),16,60.0,"[47.5, 90.0]",16,72.5,"[49.5, 82.5]",-12.5,0.7913367801006604
+Days to Moribund Orthotopic [Primary],MKI67 mRNA (Z),16,56.5,"[42.2, 65.0]",16,77.5,"[49.5, 84.8]",-21.0,0.24166836210012976
+Days in Flank [Secondary],RegMatch Cell-Cycle Influence (7 TFs),16,60.0,"[30.0, 90.0]",16,60.0,"[41.2, 90.0]",0.0,0.4548429405703245
+Days in Flank [Secondary],7-TF Cell-Cycle mRNA (mean Z),16,60.0,"[30.0, 90.0]",16,60.0,"[48.0, 90.0]",0.0,0.33641980714716435
+Days in Flank [Secondary],MKI67 mRNA (Z),16,60.0,"[30.0, 97.5]",16,60.0,"[30.0, 90.0]",0.0,0.8780883665111654

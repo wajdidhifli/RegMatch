@@ -1,0 +1,42 @@
+{
+  "diagnostics": {
+    "ortho_vs_flank_spearman": 0.5316956537306202,
+    "regmatch_cc_vs_7tf_mrna_spearman": 0.7918964518647227,
+    "regmatch_cc_vs_mki67_spearman": 0.7261715897358415,
+    "7tf_mrna_vs_mki67_spearman": 0.7845433255269321
+  },
+  "paired_contrasts": {
+    "Days to Moribund Orthotopic [Primary]": {
+      "7-TF Cell-Cycle mRNA (mean Z)": {
+        "delta_rho_reg_minus_ctrl": -0.1465587101379575,
+        "ci_lo": -0.3003367354112806,
+        "ci_hi": 0.0032870465290608278,
+        "p_two_sided_boot": 0.055188962207558485,
+        "n_valid": 5000
+      },
+      "MKI67 mRNA (Z)": {
+        "delta_rho_reg_minus_ctrl": -0.10744780865413572,
+        "ci_lo": -0.315983157216084,
+        "ci_hi": 0.09614327662728307,
+        "p_two_sided_boot": 0.31593681263747253,
+        "n_valid": 5000
+      }
+    },
+    "Days in Flank [Secondary]": {
+      "7-TF Cell-Cycle mRNA (mean Z)": {
+        "delta_rho_reg_minus_ctrl": 0.056780763149068054,
+        "ci_lo": -0.1119120030788573,
+        "ci_hi": 0.2325301858166295,
+        "p_two_sided_boot": 0.519496100779844,
+        "n_valid": 5000
+      },
+      "MKI67 mRNA (Z)": {
+        "delta_rho_reg_minus_ctrl": -0.033576716503576104,
+        "ci_lo": -0.24021453759016603,
+        "ci_hi": 0.166836145227773,
+        "p_two_sided_boot": 0.7518496300739852,
+        "n_valid": 5000
+      }
+    }
+  }
+}

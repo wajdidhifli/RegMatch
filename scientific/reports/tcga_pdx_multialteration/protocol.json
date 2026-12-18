@@ -1,0 +1,66 @@
+{
+  "protocol_version": "1.0-locked",
+  "lock_date": "2026-12-18",
+  "seed": 20261218,
+  "bootstrap_replicates": 5000,
+  "random_null_replicates": 10000,
+  "tcga_source": "gbm_tcga_pub2013",
+  "mayo_source": "gbm_mayo_pdx_sarkaria_2019",
+  "tcga_expression_linked_unique_patients": 518,
+  "tcga_excluded_unlinked_atlas_ids": [
+    "TCGA-02-0006",
+    "TCGA-02-0037",
+    "TCGA-02-0055",
+    "TCGA-12-0615"
+  ],
+  "mayo_frozen_pool_size": 66,
+  "mayo_uncallable_wes_pdxs": [
+    "Mayo-PDX-Sarkaria-201",
+    "Mayo-PDX-Sarkaria-228",
+    "Mayo-PDX-Sarkaria-231",
+    "Mayo-PDX-Sarkaria-232",
+    "Mayo-PDX-Sarkaria-238",
+    "Mayo-PDX-Sarkaria-242",
+    "Mayo-PDX-Sarkaria-245",
+    "Mayo-PDX-Sarkaria-280A"
+  ],
+  "shared_finite_genes": 11960,
+  "prevalence_bounds": [0.10, 0.90],
+  "nonsynonymous_classifications": [
+    "Missense_Mutation",
+    "Nonsense_Mutation",
+    "Frame_Shift_Del",
+    "Frame_Shift_Ins",
+    "In_Frame_Del",
+    "In_Frame_Ins",
+    "Splice_Site",
+    "Translation_Start_Site",
+    "Nonstop_Mutation"
+  ],
+  "canonical_candidates": [
+    {"id": "EGFR_amp", "gene": "EGFR", "event_type": "amp", "eligible": true},
+    {"id": "PDGFRA_amp", "gene": "PDGFRA", "event_type": "amp", "eligible": false, "reason": "Mayo PDX prevalence 1.5% < 10%"},
+    {"id": "CDK4_amp", "gene": "CDK4", "event_type": "amp", "eligible": true},
+    {"id": "MDM2_amp", "gene": "MDM2", "event_type": "amp", "eligible": false, "reason": "TCGA prevalence 8.0% < 10%"},
+    {"id": "CDKN2A_del", "gene": "CDKN2A", "event_type": "homdel", "eligible": true},
+    {"id": "PTEN_alt", "gene": "PTEN", "event_type": "homdel_or_mut", "eligible": true},
+    {"id": "TP53_mut", "gene": "TP53", "event_type": "mut", "eligible": true},
+    {"id": "NF1_alt", "gene": "NF1", "event_type": "homdel_or_mut", "eligible": false, "reason": "TCGA prevalence 9.1% < 10%"},
+    {"id": "RB1_alt", "gene": "RB1", "event_type": "homdel_or_mut", "eligible": false, "reason": "TCGA prevalence 7.0% < 10%"},
+    {"id": "PIK3CA_mut", "gene": "PIK3CA", "event_type": "mut", "eligible": false, "reason": "TCGA prevalence 9.2% < 10%"},
+    {"id": "PIK3R1_mut", "gene": "PIK3R1", "event_type": "mut", "eligible": false, "reason": "TCGA prevalence 9.2% < 10%"}
+  ],
+  "eligible_drivers": ["EGFR_amp", "CDKN2A_del", "CDK4_amp", "PTEN_alt", "TP53_mut"],
+  "primary_endpoint": "macro_average_balanced_accuracy",
+  "primary_comparison": ["RegMatch Influence (CCC)", "Celligner (Raw -> cPCA+MNN, Pearson)"],
+  "compact_references": ["Cohort-Z mRNA (Pearson)", "Raw mRNA (Pearson)", "Random Baseline"],
+  "celligner_params": {
+    "n_cpcs": 4,
+    "n_hvg": 1000,
+    "k_model": 5,
+    "k_tumor": 50,
+    "sigma": 0.1,
+    "alpha": 1.0,
+    "do_scale": false
+  }
+}

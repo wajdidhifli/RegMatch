@@ -1,0 +1,29 @@
+{
+  "delta_macro_balacc_reg_minus_cel": -0.021531870565407396,
+  "patient_bootstrap": {
+    "n_valid_draws": 5000,
+    "ci_lo": -0.05538064359069839,
+    "ci_hi": 0.012472137278205215,
+    "p_two_sided": 0.21995600879824034,
+    "boot_sd": 0.017450445592136325
+  },
+  "pdx_cluster_bootstrap": {
+    "n_valid_draws": 5000,
+    "ci_lo": -0.05710325003431416,
+    "ci_hi": 0.01936500532264296,
+    "p_two_sided": 0.2835432913417317,
+    "boot_sd": 0.01929921440734186
+  },
+  "twoway_cluster_bootstrap": {
+    "n_valid_draws": 5000,
+    "ci_lo": -0.08065278060038568,
+    "ci_hi": 0.043397913162214044,
+    "p_two_sided": 0.495500899820036,
+    "boot_sd": 0.030944486565268967
+  },
+  "celligner_mnn_diagnostics": {
+    "n_mnn_pairs": 1771,
+    "unique_tumors_in_mnn": 480,
+    "unique_models_in_mnn": 66
+  }
+}

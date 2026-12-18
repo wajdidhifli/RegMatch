@@ -1,0 +1,26 @@
+{
+  "regmatch_joint_macro_balacc": 0.6043789920597726,
+  "celligner_joint_macro_balacc": 0.6262542229714397,
+  "delta_joint_macro_balacc": -0.0218752309116671,
+  "patient_bootstrap": {
+    "n_valid_draws": 5000,
+    "ci_lo": -0.05638112276961571,
+    "ci_hi": 0.011241193456905815,
+    "p_two_sided": 0.20595880823835233,
+    "boot_sd": 0.01741376073167962
+  },
+  "pdx_cluster_bootstrap": {
+    "n_valid_draws": 5000,
+    "ci_lo": -0.056760631141863166,
+    "ci_hi": 0.02049303779451458,
+    "p_two_sided": 0.2835432913417317,
+    "boot_sd": 0.01951075865359341
+  },
+  "twoway_cluster_bootstrap": {
+    "n_valid_draws": 5000,
+    "ci_lo": -0.08138219400690848,
+    "ci_hi": 0.04327917493869175,
+    "p_two_sided": 0.49350129974005197,
+    "boot_sd": 0.03131372293305758
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "protocol_version": "1.0-locked",
+  "lock_date": "2026-12-18",
+  "seed": 20261218,
+  "bootstrap_replicates": 5000,
+  "mc_permutations": 10000,
+  "pdx_pool_size": 66,
+  "phenotyped_pdx_count": 62,
+  "excluded_missing_pdxs": [
+    "Mayo-PDX-Sarkaria-238",
+    "Mayo-PDX-Sarkaria-242",
+    "Mayo-PDX-Sarkaria-245",
+    "Mayo-PDX-Sarkaria-280A"
+  ],
+  "cell_cycle_program_tfs": [
+    "E2F1",
+    "E2F7",
+    "E2F8",
+    "FOXM1",
+    "MYBL2",
+    "PLK1",
+    "CDK1"
+  ],
+  "expression_controls": [
+    "7-TF Cell-Cycle mRNA (mean Z)",
+    "MKI67 mRNA (Z)"
+  ],
+  "primary_outcome": "Days to Moribund Orthotopic",
+  "secondary_outcome": "Days in Flank",
+  "primary_analysis_unit": "62 independent phenotyped Mayo Clinic PDXs",
+  "primary_statistic": "Spearman rho (higher cell-cycle influence -> shorter Days to Moribund Orthotopic, rho < 0)",
+  "near_tie_window_ccc": 0.03,
+  "near_tie_min_cc_gap_sd": 0.50,
+  "celligner_params": {
+    "n_cpcs": 4,
+    "n_hvg": 1000,
+    "k_model": 5,
+    "k_tumor": 50,
+    "sigma": 0.1,
+    "alpha": 1.0
+  }
+}
